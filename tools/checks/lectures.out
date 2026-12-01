@@ -1,4 +1,4 @@
-OK   6 lecture-day pages found  [2026-10-20, 2026-10-22, 2026-10-27, 2026-10-29, 2026-11-03, 2026-11-10]
+OK   7 lecture-day pages found  [2026-10-20, 2026-10-22, 2026-10-27, 2026-10-29, 2026-11-03, 2026-11-10, 2026-11-12]
 OK   2026-10-20: frontmatter lecture date equals the file name
 OK   2026-10-20: the title starts with the right weekday and date (Tue Oct 20)  [Tue Oct 20 — Graphs,]
 OK   2026-10-20: the meta line gives the date as Tuesday, October 20, 2026
@@ -47,6 +47,14 @@ OK   2026-11-10: linked from the hub page
 OK   2026-11-10: the transcript named in the sources exists  [694494693 - 1_xa6moxf5 - PID 1329972.txt]
 OK   2026-11-10: all 5 quoted strings occur word for word in the transcript  [[]]
 OK   2026-11-10: the 8 transcript phrases cited in the sources occur in the transcript  [[]]
-OK   33 quotations checked in all
+OK   2026-11-12: frontmatter lecture date equals the file name
+OK   2026-11-12: the title starts with the right weekday and date (Thu Nov 12)  [Thu Nov 12 — Indepen]
+OK   2026-11-12: the meta line gives the date as Thursday, November 12, 2026
+OK   2026-11-12: previous/next links point to the neighboring lecture days
+OK   2026-11-12: linked from the hub page
+OK   2026-11-12: the transcript named in the sources exists  [695196313 - 1_8gd4a7h2 - PID 1329972.txt]
+OK   2026-11-12: all 17 quoted strings occur word for word in the transcript  [[]]
+OK   2026-11-12: the 8 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   50 quotations checked in all
 
 ALL OK

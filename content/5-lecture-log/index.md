@@ -28,6 +28,7 @@ Thursday, November 5 was announced as an optional review session for Midterm 2 i
 | day | covered | worked in class | page |
 |---|---|---|---|
 | Tue Nov 10 | optimization and decision problems; problems as languages; many-one and Karp reductions; the lemma and its contrapositive; independent set, clique, vertex cover | independent set reduces to clique | [[5-lecture-log/2026-11-10\|Nov 10]] |
+| Thu Nov 12 | why the three graph problems are equally hard; P, NP, certificates and verifiers; NP-hard and NP-complete; what P versus NP would mean; CNF formulas, SAT, 3SAT | independent set reduces to vertex cover; the first step of SAT to 3SAT | [[5-lecture-log/2026-11-12\|Nov 12]] |
 
 ## What was announced, in one place
 
@@ -43,8 +44,12 @@ Thursday, November 5 was announced as an optional review session for Midterm 2 i
 | [[5-lecture-log/2026-11-03\|Nov 3]] | Midterm 2 | "mostly focusing on reductions"; Bellman–Ford and Floyd–Warshall are black boxes, their internals are not examined; three practice exams and review sessions |
 | [[5-lecture-log/2026-11-10\|Nov 10]] | Homework 10 | due Tuesday, November 17; the second-to-last homework |
 | [[5-lecture-log/2026-11-10\|Nov 10]] | write-ups | an NP-hardness reduction shows the algorithm, says "polynomial time", and proves both directions |
+| [[5-lecture-log/2026-11-12\|Nov 12]] | GPS 10, Homework 10 | GPS 10 due Monday, November 16; Homework 10 due Tuesday, November 17 |
+| [[5-lecture-log/2026-11-12\|Nov 12]] | write-ups | the reduction's algorithm sees only the input, never a solution; the proof needs both directions even when the algorithm is one line; to prove a problem NP-hard, reduce a known NP-hard problem to it |
+| [[5-lecture-log/2026-11-12\|Nov 12]] | scope | SAT is NP-hard: stated, not proved in class; nondeterministic Turing machines and EXP are not pursued |
+| [[5-lecture-log/2026-11-12\|Nov 12]] | what is next | next week: NP-hardness proofs by example |
 
 Related: [[2-algorithms/index|Part 2 · Algorithms]] · [[3-homework-and-exams/index|homework and exams]] · [[0-toolkit/06-how-exams-are-graded|how exams are graded]]
 
 ### Sources for this page
-The six lecture-recording transcripts in the course folder (automatic transcripts, named by recording number), one per page above. Lectures before October 20 and the review session of November 5 have no transcript there.
+The seven lecture-recording transcripts in the course folder (automatic transcripts, named by recording number), one per page above. Lectures before October 20 and the review session of November 5 have no transcript there.

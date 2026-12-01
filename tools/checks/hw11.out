@@ -1,0 +1,24 @@
+OK   1(a) G has a Hamiltonian path <=> H has a dandelion of length >= n, on 195 graphs with 1-5 vertices  [[]]
+OK   1(a) example: the path a-b-c gives a dandelion of length 3 (s, a, b, c with petals at s)
+OK   1(a) example: the star with 3 leaves has no Hamiltonian path, and H has no dandelion of length 4  [3]
+OK   1(a) n = 1: H is the path v1 - s - p1, and the dandelion s, p1 with petal s v1 has a path that is not in G, which is why the page treats n <= 1 apart
+OK   1(a) the degree bound: every original vertex has degree <= n in H, s has 2n, petal vertices 1
+OK   1(b) G has an independent set of size k <=> H has a triangle-free set of size k + m, on 848 (graph, k) pairs  [[]]
+OK   1(b) the exchange (replace u by x_uv while u, v are both in T) keeps T triangle-free and ends with T and V independent  [[]]
+OK   1(b) example: in the triangle a, b, c, the set {a, b, x_bc, x_ca} is triangle-free
+OK   1(b) example: replacing a by x_ab gives {b, x_ab, x_bc, x_ca}, still triangle-free, with one original vertex
+OK   1(b) example: the triangle's largest independent set has size 1, and H's largest triangle-free set has size 1 + 3 = 4
+OK   2(a) some subset sums to t <=> some s-b path scores >= t with k = t + 1, on 3000 random instances  [[]]
+OK   2(a) example: x = (3, 5, 7), t = 8: the detours through y1 and y2 leave health 1 and score 8
+OK   2(a) example: through y2 and y3 the damage is 12 >= 9, so the PC dies
+OK   2(a) example: through y3 alone the PC survives with score 7 < 8
+OK   2(a) example: the best score of the instance is exactly 8
+OK   2(a) the graph has 2n + 1 vertices and 3n edges
+OK   3 G has a Hamiltonian cycle <=> G with a triangle at every vertex has a double-Hamiltonian tour, on 33 graphs with 3-4 vertices  [[]]
+OK   3 (=>) example: on a triangle, the tour v, v_flat, v_sharp, v_flat, v_sharp, v, then on to the next vertex, visits every vertex of H twice
+OK   3 the bowtie (two triangles sharing a vertex) has no Hamiltonian cycle
+OK   3 ... but has a double-Hamiltonian tour: x, a, b, a, b, x, c, d, c, d
+OK   3 so adding a self-loop at every vertex cannot be a correct reduction: the bowtie plus self-loops is a YES instance built from a NO instance
+OK   3 the triangle gadget gets the bowtie right: no double-Hamiltonian tour
+
+ALL OK
