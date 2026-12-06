@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """Checks for the lecture log, content/5-lecture-log/YYYY-MM-DD.md.
 
-usage: python3 tools/checks/lectures.py "<course folder>/Transcripts"
+usage: python3 tools/checks/lectures.py "<course folder>/Transcripts" [fa25]
+
+With a second argument, checks the pages of an earlier semester in content/5-lecture-log/<sub>/ against the
+transcripts in Transcripts/<sub>/ (links then point to 5-lecture-log/<sub>/<day>).
 
 For every lecture-day page:
-  * the transcript file named in its "Sources for this page" paragraph exists in the given folder;
+  * the transcript file(s) named in its "Sources for this page" paragraph exist in the given folder (a page may
+    name several, e.g. a lecture and a follow-up video of the same day; quotations are then checked against all);
   * every string in double quotation marks in the page body (quote boxes and inline phrases) occurs in that
     transcript word for word, ignoring case and punctuation; text in [square brackets] inside a quotation is an
     editorial replacement and is skipped;
@@ -36,8 +40,10 @@ def norm(s):
 
 if len(sys.argv) < 2:
     sys.exit(__doc__)
-TDIR = sys.argv[1]
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "content", "5-lecture-log")
+SUB = sys.argv[2].strip("/") if len(sys.argv) > 2 else ""
+TDIR = os.path.join(sys.argv[1], SUB) if SUB else sys.argv[1]
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "content", "5-lecture-log", SUB)
+PFX = "5-lecture-log/" + (SUB + "/" if SUB else "")
 pages = sorted(glob.glob(os.path.join(ROOT, "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md")))
 days = [os.path.basename(p)[:-3] for p in pages]
 check(f"{len(pages)} lecture-day pages found", len(pages) >= 1, ", ".join(days))
@@ -58,17 +64,17 @@ for k, p in enumerate(pages):
     long_date = f"{d.strftime('%A')}, {MONTHS[d.month - 1]} {d.day}, {d.year}"
     meta = body.strip().splitlines()[0]
     check(f"{day}: the meta line gives the date as {long_date}", long_date in meta)
-    prev_ok = (k == 0 and "previous:" not in meta) or (k > 0 and f"previous: [[5-lecture-log/{days[k - 1]}|" in meta)
-    next_ok = (k == len(days) - 1 and "next:" not in meta) or (k < len(days) - 1 and f"next: [[5-lecture-log/{days[k + 1]}|" in meta)
+    prev_ok = (k == 0 and "previous:" not in meta) or (k > 0 and f"previous: [[{PFX}{days[k - 1]}|" in meta)
+    next_ok = (k == len(days) - 1 and "next:" not in meta) or (k < len(days) - 1 and f"next: [[{PFX}{days[k + 1]}|" in meta)
     check(f"{day}: previous/next links point to the neighboring lecture days", prev_ok and next_ok)
-    check(f"{day}: linked from the hub page", f"[[5-lecture-log/{day}\\|" in hub or f"[[5-lecture-log/{day}|" in hub)
-    m = re.search(r"\(file `([^`]+\.txt)`\)", sources)
-    path = os.path.join(TDIR, m.group(1)) if m else ""
-    found = bool(m) and os.path.isfile(path)
-    check(f"{day}: the transcript named in the sources exists", found, m.group(1) if m else "no file named")
+    check(f"{day}: linked from the hub page", f"[[{PFX}{day}\\|" in hub or f"[[{PFX}{day}|" in hub)
+    names = re.findall(r"\(file `([^`]+\.txt)`\)", sources)
+    paths = [os.path.join(TDIR, n) for n in names]
+    found = bool(names) and all(os.path.isfile(x) for x in paths)
+    check(f"{day}: the transcript(s) named in the sources exist", found, ", ".join(names) if names else "no file named")
     if not found:
         continue
-    tr = norm(open(path, encoding="utf-8").read())
+    tr = " | ".join(norm(open(x, encoding="utf-8").read()) for x in paths)
     quotes = re.findall(r'"([^"\n]+)"', body)
     missing = []
     for q in quotes:

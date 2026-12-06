@@ -56,7 +56,7 @@ tags: [exam, final, algorithms, np-hardness, undecidability, regular]
 > **Recurrences:** compare consecutive levels of the recursion tree ([[concepts/recursion-trees]]). **A memoization claim:** draw which entries an entry reads; an order exists only if those arrows never go both ways ([[concepts/memoization]]). **A reduction to check:** make the table "what does the built machine do on each input when $M$ halts / when $M$ hangs" — every item follows from it ([[concepts/undecidability-reductions]]).
 
 > [!key]- Answers (a)
-> 1. **Yes.** The level sums are $n^2, \tfrac13n^2, \tfrac19n^2, \ldots$, a decreasing geometric series, so $T(n) = O(n^2)$, which is also $O(n^2\log n)$: $O(\cdot)$ is only an upper bound.
+> 1. **Yes, read literally, but the key may say No.** The level sums are $n^2, \tfrac13n^2, \tfrac19n^2, \ldots$, a decreasing geometric series, so $T(n) = \Theta(n^2)$, and $O(n^2\log n)$ is a true but loose upper bound. On the matching item of Practice Final 2 (6(a)2, "the solution … is $O(n^2\log n)$") the Fall 2025 instructor answered **No** ([[5-lecture-log/fa25/2025-12-09|review day]]). Here the word is "implies", which reads more literally. Check the official solution after Monday's session; the instructions say to check "No" when in doubt.
 > 2. **No.** $\tfrac12 + \tfrac13 + \tfrac16 = 1$, so every level of the recursion tree sums to $n$ for about $\log_6 n$ levels: $T(n) = \Theta(n\log n)$ when the $O(n)$ term is $\Theta(n)$.
 > 3. **Yes.** A forest with $V$ vertices and $c$ components has $V - c$ edges; $c = 149$ works, for example a path on 226 vertices plus 148 isolated vertices.
 > 4. **Yes.** Bellman–Ford runs in $O(VE)$ time on every graph without negative cycles; positive weights are a special case (Dijkstra is faster, but that does not make the statement false).
@@ -71,7 +71,7 @@ tags: [exam, final, algorithms, np-hardness, undecidability, regular]
 > 5. **Yes.** $\textsf{Chalmers} = \{\langle M\rangle \mid \{\mathtt{STEAMED}, \mathtt{HAMS}\}\subseteq\textsf{Accept}(M)\}$ depends only on the language; a machine that accepts everything is in it and one that rejects everything is not, so Rice's theorem applies.
 
 > [!trap] Where the points go
-> - (a)1 is deliberately subtle: "$O(n^2\log n)$" is a true upper bound even though the tight answer is $O(n^2)$. Test 2 repeats the trick with $4T(n/4)+O(n^2)$.
+> - (a)1 is deliberately subtle: the tight answer is $\Theta(n^2)$. Whether a loose $O(n^2\log n)$ counts as true depends on the key; on the same kind of item in test 2 ($4T(n/4)+O(n^2)$) the Fall 2025 instructor said No ([[5-lecture-log/fa25/2025-12-09|review day]]).
 > - (b): "hangs" is not "rejects". A machine that never halts on $x$ does not reject $x$ — it fails to accept it. Items (2)–(4) turn on exactly that.
 
 ## Problem 3 — Counting AVL-balanced vertices

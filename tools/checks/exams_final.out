@@ -45,7 +45,7 @@ OK   F2 4: the handout's example gives 7 and 12  [7, 12]
 OK   F2 4: NMRORMN and MAYBYAM are palindromic subsequences; MAYBYAMIRORI = MAYBYAM • IRORI a double-palindromic one
 OK   F2 5: depth(v) = 1 + min(depth of children) agrees with brute force over all connected subgraphs (200 random trees, ≤ 11 nodes)
 OK   F2 6(a)1: 4T(n/4) + n is Θ(n log n)
-OK   F2 6(a)2: 4T(n/4) + n² is Θ(n²), hence also O(n² log n)
+OK   F2 6(a)2: 4T(n/4) + n² is Θ(n²), not n² log n (answer No, as in the Fall 2025 walkthrough)
 OK   F2 6(a)5: increasing j reads Huh(i, j+1) before it is written; decreasing j does not and matches the recursion
 OK   F2 6(b): M accepts w ⟹ WaddleAway accepts GRAPES; M diverges ⟹ WaddleAway hangs on GRAPES (does not reject)
 OK   F2 6(b): DecideHalt accepts exactly when M halts on w (accepts or rejects): the reduction is correct

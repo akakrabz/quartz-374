@@ -833,7 +833,7 @@ def T4b(n):
 
 ns4 = [4 ** k for k in range(6, 18)]
 check("F2 6(a)1: 4T(n/4) + n is Θ(n log n)", settles(ratios(T4a, lambda n: n * math.log(n), ns4), 0.03))
-check("F2 6(a)2: 4T(n/4) + n² is Θ(n²), hence also O(n² log n)", settles(ratios(T4b, lambda n: n * n, ns4)))
+check("F2 6(a)2: 4T(n/4) + n² is Θ(n²), not n² log n (answer No, as in the Fall 2025 walkthrough)", settles(ratios(T4b, lambda n: n * n, ns4)))
 
 
 def huh_rec(A, n):  # A[0..n], A[0] given a value so the recursion is defined

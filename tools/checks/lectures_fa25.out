@@ -1,0 +1,52 @@
+OK   6 lecture-day pages found  [2025-11-13, 2025-11-18, 2025-11-20, 2025-12-02, 2025-12-04, 2025-12-09]
+OK   2025-11-13: frontmatter lecture date equals the file name
+OK   2025-11-13: the title starts with the right weekday and date (Thu Nov 13)  [Thu Nov 13 (Fall 202]
+OK   2025-11-13: the meta line gives the date as Thursday, November 13, 2025
+OK   2025-11-13: previous/next links point to the neighboring lecture days
+OK   2025-11-13: linked from the hub page
+OK   2025-11-13: the transcript(s) named in the sources exist  [587508453 - 1_aq02yyt3 - PID 1329972.txt]
+OK   2025-11-13: all 5 quoted strings occur word for word in the transcript  [[]]
+OK   2025-11-13: the 4 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   2025-11-18: frontmatter lecture date equals the file name
+OK   2025-11-18: the title starts with the right weekday and date (Tue Nov 18)  [Tue Nov 18 (Fall 202]
+OK   2025-11-18: the meta line gives the date as Tuesday, November 18, 2025
+OK   2025-11-18: previous/next links point to the neighboring lecture days
+OK   2025-11-18: linked from the hub page
+OK   2025-11-18: the transcript(s) named in the sources exist  [588950793 - 1_rr3idcl7 - PID 1329972.txt]
+OK   2025-11-18: all 8 quoted strings occur word for word in the transcript  [[]]
+OK   2025-11-18: the 1 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   2025-11-20: frontmatter lecture date equals the file name
+OK   2025-11-20: the title starts with the right weekday and date (Thu Nov 20)  [Thu Nov 20 (Fall 202]
+OK   2025-11-20: the meta line gives the date as Thursday, November 20, 2025
+OK   2025-11-20: previous/next links point to the neighboring lecture days
+OK   2025-11-20: linked from the hub page
+OK   2025-11-20: the transcript(s) named in the sources exist  [589728383 - 1_pona3tjr - PID 1329972.txt]
+OK   2025-11-20: all 6 quoted strings occur word for word in the transcript  [[]]
+OK   2025-11-20: the 2 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   2025-12-02: frontmatter lecture date equals the file name
+OK   2025-12-02: the title starts with the right weekday and date (Tue Dec 2)  [Tue Dec 2 (Fall 2025]
+OK   2025-12-02: the meta line gives the date as Tuesday, December 2, 2025
+OK   2025-12-02: previous/next links point to the neighboring lecture days
+OK   2025-12-02: linked from the hub page
+OK   2025-12-02: the transcript(s) named in the sources exist  [592943313 - 1_mz8gmjuj - PID 1329972.txt]
+OK   2025-12-02: all 6 quoted strings occur word for word in the transcript  [[]]
+OK   2025-12-02: the 2 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   2025-12-04: frontmatter lecture date equals the file name
+OK   2025-12-04: the title starts with the right weekday and date (Thu Dec 4)  [Thu Dec 4 (Fall 2025]
+OK   2025-12-04: the meta line gives the date as Thursday, December 4, 2025
+OK   2025-12-04: previous/next links point to the neighboring lecture days
+OK   2025-12-04: linked from the hub page
+OK   2025-12-04: the transcript(s) named in the sources exist  [594844453 - 1_9udtgfcu - PID 1329972.txt]
+OK   2025-12-04: all 8 quoted strings occur word for word in the transcript  [[]]
+OK   2025-12-04: the 1 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   2025-12-09: frontmatter lecture date equals the file name
+OK   2025-12-09: the title starts with the right weekday and date (Tue Dec 9)  [Tue Dec 9 (Fall 2025]
+OK   2025-12-09: the meta line gives the date as Tuesday, December 9, 2025
+OK   2025-12-09: previous/next links point to the neighboring lecture days
+OK   2025-12-09: linked from the hub page
+OK   2025-12-09: the transcript(s) named in the sources exist  [595956363 - 1_sk1h9oij - PID 1329972.txt, 596142553 - 1_s61uuw9w - PID 1329972.txt]
+OK   2025-12-09: all 13 quoted strings occur word for word in the transcript  [[]]
+OK   2025-12-09: the 3 transcript phrases cited in the sources occur in the transcript  [[]]
+OK   46 quotations checked in all
+
+ALL OK
