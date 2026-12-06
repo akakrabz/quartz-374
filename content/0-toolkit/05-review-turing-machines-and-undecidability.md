@@ -207,6 +207,8 @@ The final allows two double-sided, handwritten letter sheets for the whole cours
 
 ## 10. A study plan for the final
 
+The week before the exam, the whole-course plan built around the three practice finals is on [[0-toolkit/10-final-review#7-a-plan-sat-dec-5-to-thu-dec-10|the final exam review]]; the course has announced only true/false, multiple-choice or short-answer questions on undecidability, so the reduction table of §3 and the true/false items of §7 matter most.
+
 > [!tip] Chapters 6–9 between Midterm 2 (Nov 9) and the final (Dec 11)
 > 1. **Read first, once.** Chapter 6 for the definitions and conventions; Chapter 7 slowly, section by section, rewriting each template from memory; Chapters 8 and 9 for the statements in §4 and §5 above.
 > 2. **Drill the three proofs.** Work the [[problems/undecidability-by-reduction-and-by-rice|worked problem]] without looking, then the [[practice/07-undecidability|Chapter 7 practice]] problems: one diagonal argument, two reductions and two Rice proofs a day for a week, each graded against its rubric.

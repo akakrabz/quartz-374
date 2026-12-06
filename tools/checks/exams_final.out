@@ -1,0 +1,71 @@
+============================== Practice final 1 ==============================
+OK   F1 1(a)1: (∅*)* = {ε} is finite
+OK   F1 1(a)4: 0* is infinite, regular (so in P, so not NP-hard unless P = NP)
+OK   F1 1(b): the fixed NO instance (two disjoint triangles) is neither a tree nor Hamiltonian-path
+OK   F1 1(b)2: a tree has a Hamiltonian path iff it is a path (all graphs, n ≤ 5), so Tree ∩ HamPath ∈ P
+OK   F1 1(b)3: G ∈ HamPath ⟺ f(G) ∈ Tree ∪ HamPath for the page's reduction f (all graphs, n ≤ 5)
+OK   F1 2(a)1: 3T(n/3) + n² is Θ(n²) (ratio to n² settles), hence also O(n² log n)
+OK   F1 2(a)2: T(n/2) + T(n/3) + T(n/6) + n is Θ(n log n), not O(n): T/n grows by a constant per factor 6, T/(n log n) settles  [T/n: 15.18 → 22.21]
+OK   F1 2(a)3: a path on 226 vertices plus 148 isolated vertices is a forest with 374 vertices and 225 edges
+OK   F1 2(a)5: A = [1, 1]: Ohio(1) calls Ohio(2), which calls Ohio(1) — the recursion is cyclic
+OK   F1 2(a)5: A[i] = 0 makes Ohio(i) call itself
+OK   F1 2(a)5: filling by increasing i reads Ohio(i + A[i]) before it is written (A = [2, 1, 3])
+OK   F1 2(b)1: if M hangs on w, AuroraBorealis accepts ALBANY
+OK   F1 2(b)2: if M accepts w, SuperNintendo REJECTS ⟨AuroraBorealis⟩ (AuroraBorealis rejects STEAMED)
+OK   F1 2(b)3: if M hangs on w, DecideHalt rejects
+OK   F1 2(b)4: DecideHalt rejects every input, so it does not decide Halt
+OK   F1 3: AVLCount equals a brute-force count on 400 random full binary trees (up to 30 leaves)
+OK   F1 4(a): G has a Hamiltonian cycle ⟺ two disjoint copies of G have a Hamiltonian bicycle (all graphs n ≤ 4, 60 random n = 5)  [40 yes-instances]
+OK   F1 4(b): G is 3-colorable ⟺ the reduction's output has a clique partition of size 3 (all graphs n ≤ 5, 40 random n = 6)  [1064 yes-instances]
+OK   F1 5(a): Dijkstra without same-colored edges = brute force over walks (random graphs, n ≤ 5)  [276 compared]
+OK   F1 5(b): Dijkstra on (vertex, color of the last edge) = brute force over walks (random graphs, n ≤ 5)  [288 compared]
+OK   F1 6(a): Vankin's Mile DP = brute force over all games (300 random grids, n ≤ 4)
+OK   F1 6(b): Vankin's Niknav DP = brute force over all palindromic games (300 random grids, n ≤ 4)
+OK   F1 6: the handout's two paths are games of the example grid, worth 23 and 15; only the right one is a palindrome
+OK   F1 6: on the example grid the best Mile score is 29 (8, 5, 1, 5, 6, −4, 8 from row 2, column 1) and the best Niknav score is 15  [29, 15]
+OK   F1 7(a): the three-state DFA accepts exactly L_a (all strings over {0,1,2} up to length 8)
+OK   F1 7(a): the handout's examples
+OK   F1 7(b): the handout's examples
+OK   F1 7(b): fooling set 0*: suffix 1^j 2^(i+j+1) puts 0^i in L_b and 0^j out of it (all i ≠ j < 12)
+============================== Practice final 2 ==============================
+OK   F2 1(a): the handout's examples
+OK   F2 1(a): fooling set 0^+: suffix z = 1010… of length i−1 puts 0^i in L_a and 0^j out (all i ≠ j ≤ 13)
+OK   F2 1(b): an even number of odd-length runs ⟺ even length (all strings up to length 14)
+OK   F2 1(b): the two-state DFA and ((0+1)(0+1))* both describe L_b (strings up to length 12, and exact equivalence)
+OK   F2 1(b): the handout's examples
+OK   F2 2: right, left, left, right, right, left, right wins the first example
+OK   F2 2: the search says the first example is winnable and the second is not
+OK   F2 2: second example: after the forced first move right, both second moves leave Aladdin's row
+OK   F2 2: breadth-first search over pairs (i, j) = brute force over all move sequences (250 random puzzles, n ≤ 4)
+OK   F2 3(a): α(G) ≥ k ⟺ G + K_(k−1) has a mostly independent set of size ≥ 2k−1 (all graphs n ≤ 4, 120 random n ∈ {5,6}; k ≤ 4)  [529 yes-instances]
+OK   F2 3(b): α(G) ≥ k ⟺ G joined to k new independent vertices has two disjoint independent sets of size k (n ≤ 6, k ≤ min(4, n))  [476 yes-instances]
+OK   F2 4(a): LPS(1, n) = brute force over all subsequences (400 random strings up to length 11)
+OK   F2 4(b): max over k of LPS(1,k) + LPS(k+1,n) = brute force over all subsequences
+OK   F2 4: the handout's example gives 7 and 12  [7, 12]
+OK   F2 4: NMRORMN and MAYBYAM are palindromic subsequences; MAYBYAMIRORI = MAYBYAM • IRORI a double-palindromic one
+OK   F2 5: depth(v) = 1 + min(depth of children) agrees with brute force over all connected subgraphs (200 random trees, ≤ 11 nodes)
+OK   F2 6(a)1: 4T(n/4) + n is Θ(n log n)
+OK   F2 6(a)2: 4T(n/4) + n² is Θ(n²), hence also O(n² log n)
+OK   F2 6(a)5: increasing j reads Huh(i, j+1) before it is written; decreasing j does not and matches the recursion
+OK   F2 6(b): M accepts w ⟹ WaddleAway accepts GRAPES; M diverges ⟹ WaddleAway hangs on GRAPES (does not reject)
+OK   F2 6(b): DecideHalt accepts exactly when M halts on w (accepts or rejects): the reduction is correct
+OK   F2 7(a)2: the prefix dynamic program decides L* from a decider for L (60 random finite L, all strings ≤ 7)
+OK   F2 7(b): x ↦ (1 if x = 0 else 0) reduces A = {0} to B = {1}, and A ∩ B = ∅
+============================== Practice final 3 ==============================
+OK   F3 2(a)1: 8T(n/2) + n² is Θ(n³), not O(n²)
+OK   F3 2(a)2: 2T(n/8) + n² is Θ(n²)
+OK   F3 2(a)5: What has a cyclic dependency, (i,j) → (i+1,j+1) → (i+1,j) → (i,j), so no evaluation order exists
+OK   F3 2(b)2: a dag has a Hamiltonian path iff consecutive vertices of a topological order are joined (all dags, n ≤ 4)
+OK   F3 3: reachable ∩ co-reachable states contain a cycle ⟺ L(M) is infinite (500 random DFAs, ≤ 6 states)  [298 infinite]
+OK   F3 4: the example: optimum 16, and −6 and 2 are values of tilings
+OK   F3 4: the dynamic program = the best of all tilings (400 random grids, n ≤ 12)
+OK   F3 4: a 2×n grid has F(n+1) tilings (n = 12: 233)
+OK   F3 5(a): G has a vertex cover of size ≤ k ⟺ G (red) plus n isolated blue vertices has a colorful cover of size ≤ 2k  [399 yes-instances]
+OK   F3 5(b): G has a directed Hamiltonian cycle ⟺ the split graph has a rainbow Hamiltonian cycle (all digraphs n ≤ 3, 60 random n = 4)  [31 yes-instances]
+OK   F3 6: max over peaks p of Up(p) + Down(p) = brute force over all up-then-down walks (400 random grids, n ≤ 4)  [158 with a hike]
+OK   F3 7(a): the DFA and (1 + 01)* both describe L_a (all strings up to length 14, and exact equivalence)
+OK   F3 7(a): the handout's examples
+OK   F3 7(b): the handout's examples
+OK   F3 7(b): fooling set 0*: for i < j the suffix 1^j puts 0^i in L_b and 0^j out of it (all i < j < 15)
+
+ALL OK

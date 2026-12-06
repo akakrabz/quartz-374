@@ -1,6 +1,6 @@
 ---
 title: "Homework and exams"
-description: "The course's own problems worked out: the three Midterm 1 and the Midterm 2 practice tests solved in the exam's format, the labs from 6a on with every problem explained, the homework write-ups for HW6 to HW9 that teach the method while solving the problems, and a study guide for the open Homework 10 — every automaton, grammar, recurrence and reduction checked by script."
+description: "The course's own problems worked out: the Midterm 1, Midterm 2 and final-exam practice tests solved in the exam's format, the labs from 6a on with every problem explained, the homework write-ups for HW6 to HW9 that teach the method while solving the problems, and a study guide for the open Homework 10 — every automaton, grammar, recurrence and reduction checked by script."
 tags: [exam, homework, lab]
 ---
 
@@ -30,6 +30,18 @@ Five problems each in the Midterm 2 format (short answers, dynamic programming, 
 | DP | a dance contest · voting districts · $k$ intervals with the smallest maximum sum · the longest mostly odd increasing subsequence | [[3-homework-and-exams/midterm-2-dp-practice\|solutions]] |
 
 The material is reviewed in [[0-toolkit/08-review-algorithms|the Midterm 2 review]], and condensed for the handwritten sheet in [[0-toolkit/09-midterm-2-cheat-sheet|the Midterm 2 cheat sheet]].
+
+## Final exam practice tests
+
+Seven problems each in 180 minutes, in the final's format (Fri Dec 11, 8–11 am): two true/false problems, a regular-language problem, an NP-hardness proof (choose one of two) and three algorithm problems. No official solutions had been posted when these were written; every algorithm, reduction, automaton and fooling set is checked against brute force by `tools/checks/exams_final.py`. The course reviews test 1 on Mon Dec 7, test 2 on Tue Dec 8 and test 3 on Wed Dec 9: take each one timed before its session.
+
+| test | problems | page |
+|---|---|---|
+| 1 | true/false (languages, P and NP; algorithms and a broken undecidability reduction) · AVL-balanced vertices · Hamiltonian bicycle or clique partition · shortest walks with no repeated color · Vankin's Mile and its palindromic variant · a mod-3 DFA and a fooling set | [[3-homework-and-exams/final-practice-1\|solutions]] |
+| 2 | runs: a fooling set, and "even number of odd runs" · two tokens in lockstep · mostly independent sets or two disjoint independent sets · longest palindromic and double-palindromic subsequences · the largest complete subtree · true/false (algorithms and a correct reduction; languages and reductions) | [[3-homework-and-exams/final-practice-2\|solutions]] |
+| 3 | true/false (for some language; reductions; algorithms; Hamiltonian paths in dags) · is a DFA's language infinite · the best domino tiling · colorful vertex cover or rainbow Hamiltonian cycle · the longest uphill-then-downhill hike · a DFA, a regular expression and a fooling set | [[3-homework-and-exams/final-practice-3\|solutions]] |
+
+The problem types across the three tests, answer skeletons and a day-by-day plan: [[0-toolkit/10-final-review|the final exam review]].
 
 ## Labs
 
@@ -65,4 +77,4 @@ Each page states every problem (including the "harder problems to think about la
 The method behind HW6 and HW7 is [[2-algorithms/03-dynamic-programming|Chapter 3]] and its [[0-toolkit/02-proof-templates#20-writing-up-a-dynamic-program|write-up template]]; behind HW8 and HW9, [[2-algorithms/05-basic-graph-algorithms#57-graph-reductions-flood-fill|graph reductions]] and their [[0-toolkit/02-proof-templates#22-solving-a-problem-by-graph-reduction|template]]. The HW8 and HW9 pages are written from the solutions that were submitted: each solution was re-derived and checked, and a box at the end of every part says what, if anything, was changed from the submitted version. Behind HW10, [[2-algorithms/12-np-hardness|Chapter 12]] and the [[0-toolkit/02-proof-templates#23-proving-a-problem-np-hard|NP-hardness template]]. A homework that is still open gets a study guide — what each problem practices, its rubric, and where the same kind of problem is worked on this site — and no solutions. For Midterm 2 (Mon Nov 9), start from [[0-toolkit/08-review-algorithms|the algorithms review]]. What each lecture covered is in [[5-lecture-log/index|the lecture log]].
 
 ### Sources for this page
-Problems from the CS/ECE 374 A (Fall 2026) practice tests and homework handouts; the solutions are ours, and every automaton, regular expression, grammar, fooling set, recurrence, algorithm and reduction on these pages is checked against brute force by `tools/checks/exams_mt1.py`, `tools/checks/exams_mt2.py`, the lab scripts `tools/checks/labs_*.py` and the homework check scripts.
+Problems from the CS/ECE 374 A (Fall 2026) practice tests and homework handouts; the solutions are ours, and every automaton, regular expression, grammar, fooling set, recurrence, algorithm and reduction on these pages is checked against brute force by `tools/checks/exams_mt1.py`, `tools/checks/exams_mt2.py`, `tools/checks/exams_final.py`, the lab scripts `tools/checks/labs_*.py` and the homework check scripts.
