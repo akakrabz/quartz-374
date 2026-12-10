@@ -1,0 +1,24 @@
+OK   HighDegreeIS: G has an independent set of size k <=> H (k pendants per vertex) has one with all degrees >= k (4306 cases, n <= 5, 2 <= k <= n)
+OK   HighDegreeIS, H = G fails: the path a-b-c has the independent set {a, c} (k = 2), but both have degree 1
+OK   HighDegreeIS: in H the pendant vertices have degree 1 and every vertex of G has degree >= k
+OK   HalfClique: G has a clique of size k <=> H (n-k universal, k isolated, 2n vertices) has a clique of size n (5404 cases, 2 <= n <= 5)
+OK   HalfClique, H = G fails: one edge plus two isolated vertices (n = 4) has a clique on half its vertices but none of size k = 3
+OK   HalfClique, the counts: k + (n - k) = n and n + (n - k) + k = 2n
+OK   FigureEight: G has a Hamiltonian cycle <=> H (two copies glued at one vertex) has a figure eight of size >= n (1099 graphs, n <= 5)
+OK   FigureEight, H = G fails: a 4-cycle has a Hamiltonian cycle and no figure eight of size 4 (that needs 7 vertices)
+OK   FigureEight: H has 2n - 1 vertices, the number of vertices of a figure eight of size n
+OK   Tonian: G has a Hamiltonian cycle <=> G plus n isolated vertices has a cycle through at least half its vertices (1099 graphs, n <= 5)
+OK   Tonian: the same with two disjoint copies of G (1099 graphs)
+OK   Tonian, H = G fails: a triangle with a pendant vertex has a cycle through 3 of its 4 vertices and no Hamiltonian cycle
+OK   Apex: G is 3-colorable <=> G plus k - 3 apex vertices is k-colorable, k = 4, 5 (2198 cases, n <= 5)
+OK   Apex, H = G fails: K4 is 4-colorable and not 3-colorable
+OK   Balanced3Color: G is 3-colorable <=> G plus 2n isolated vertices has a balanced 3-coloring (135 graphs, n <= 5)
+OK   Balanced3Color: the same with three disjoint copies of G (135 graphs)
+OK   Balanced3Color, H = G fails: the star with 5 leaves (6 vertices) is 3-colorable and has no balanced 3-coloring
+OK   TriangleFree: the largest triangle-free set of H (a new vertex on every edge) has size alpha(G) + m (75 graphs, n <= 4)
+OK   TriangleFree, H = G fails: in a single edge both endpoints form a triangle-free set of size 2, but the largest independent set has size 1
+OK   HamPath -> HamCycle: G (n >= 2) has a Hamiltonian path <=> G plus one vertex joined to everything has a Hamiltonian cycle (1099 graphs, n <= 5)
+OK   Complement: the largest clique of G is the largest independent set of the complement (all graphs, n <= 5)
+OK   Same graph, new number: the smallest vertex cover has n - alpha(G) vertices (all graphs, n <= 5)
+
+ALL OK

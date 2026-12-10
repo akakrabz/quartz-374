@@ -1,0 +1,53 @@
+OK   W1(a) 2T(n/2) + n = Theta(n log n) (ratio settles; the wrong guess does not)
+OK   W1(b) 4T(n/2) + n = Theta(n^2) (ratio settles; the wrong guess does not)
+OK   W1(c) T(n/2) + 1 = Theta(log n) (ratio settles; the wrong guess does not)
+OK   W1(d) 3T(n/3) + n^2 = Theta(n^2) (ratio settles; the wrong guess does not)
+OK   W1(e) 2T(n/2) + 1 = Theta(n) (ratio settles; the wrong guess does not)
+OK   W1(h) T(n/3) + T(2n/3) + n = Theta(n log n) (ratio settles; the wrong guess does not)
+OK   W1(f) T(n) = T(n-1) + n = n(n+1)/2
+OK   W1(g) T(n) = 2T(n-1) + 1 with T(1) = 1 is 2^n - 1
+OK   A3 LIS of 3,1,4,1,5,9,2,6 is 4 (recurrence = exhaustive search)
+OK   A3 LIS recurrence on 300 random arrays
+OK   A4 Edit(FOOD, MONEY) = 4
+OK   A4 the edit-distance recurrence = breadth-first search over edits (150 random pairs over {A, B})
+OK   A5 LCS(ABCBDAB, BDCABA) = 4
+OK   A6 SubsetSum({3,5,7,12}): 15 yes, 13 no
+OK   A6 the subset-sum recurrence agrees with all subsets for every target up to 30
+OK   A7 Blah(i,j) from (i+1,j), (i,j-1), (i+1,j-1): decreasing i with increasing j works, and so does increasing j - i
+OK   A7 increasing i fails for Blah
+OK   A8 Zap(i,j) from (i+1,j), (i+2,j-1): decreasing i works with j in any order; increasing i fails
+OK   A9 BUBBASEESABANANA splits into 3 palindromes and no fewer
+OK   A10 ARTISTOIL has exactly 2 segmentations (ARTIST OIL, ART IS TOIL)
+OK   A11 the 9-vertex tree's largest independent set has 6 vertices (tree recurrence = all subsets)
+OK   A12 longest path from s in the example dag has length 11 (s a c t), by recurrence and by listing all paths
+OK   A13 3x3 grid: 6 monotone paths, 2 with the centre blocked
+OK   A13 ways up 10 stairs by steps of 1 or 2: 89
+OK   A14 coins 1, 3, 4, amount 6: greedy uses 3 coins, the optimum is 2
+OK   A15 knapsack (weights 1,3,4,5; values 1,4,5,7; capacity 7): best value 9
+OK   A16 maximum subarray of -2,1,-3,4,-1,2,1,-5,4 is 6 (4,-1,2,1)
+OK   B4 token row 4,2,1,2,3,1,9: square 7 is reached in 5 moves (1 5 2 4 6 7), and not in fewer
+OK   B13 with the edge b->a of weight -2: Dijkstra (settle once) reports dist(a) = 2, the true distance is 1
+OK   B5 shortest walk with length divisible by 3: BFS in G x {0,1,2} = exhaustive search (200 random digraphs)
+OK   B6 shortest path with at most k red edges: Dijkstra in k + 1 layers = all simple paths (200 random graphs)
+OK   B7 one edge may be made free: Dijkstra in two layers = trying every edge (200 random graphs)
+OK   B8 no two consecutive red edges: Dijkstra on (vertex, was the last edge red) = all walks of up to 2V edges (120 random graphs)
+OK   B12 most reliable path: Dijkstra with weights -log p = the best product over all simple paths (200 random graphs)
+OK   B11 a super-source with 0-weight edges gives every vertex its distance from the nearest source (100 random graphs)
+OK   B9 vertex costs: give each edge u->v the cost of v, add the cost of s (100 random graphs)
+OK   B14/D1 2-coloring by breadth-first search = trying all 2-colorings (all graphs, n <= 5)
+OK   B14 the dag a->b, a->c, b->d, c->d has exactly 2 topological orders
+OK   C8 independent set of size k <=> vertex cover of size n - k (all graphs, n <= 5)
+OK   C9 clique of size k in G <=> independent set of size k in the complement (definition used by the checker; spot check K4 minus an edge)
+OK   C10 HamPath -> HamCycle: add one vertex joined to everything (all graphs, 2 <= n <= 5)
+OK   C11 HamCycle -> HamPath: copy v as v', hang s on v and t on v' (all graphs, 3 <= n <= 5)
+OK   C12 a simple path with at least n - 1 edges is a Hamiltonian path (all graphs, n <= 5)
+OK   C13 VertexCover -> DominatingSet: a new vertex on every edge; smallest cover = smallest dominating set (814 graphs without isolated vertices, n <= 5)
+OK   C13 H = G fails: in a triangle one vertex dominates everything, but a vertex cover needs two
+OK   C14 Clique -> ThirdClique: n - k universal and n + k isolated vertices, clique of n among 3n (all graphs, 2 <= n <= 4)
+OK   C14 the counts: k + (n - k) = n = (n + (n - k) + (n + k)) / 3
+OK   C15 IndependentSet -> AlmostIndependentSet (at most one edge inside): add a disjoint edge, ask for k + 2 (all graphs, n <= 5)
+OK   C15 H = G fails: one edge, k = 2
+OK   C16 HamPath -> HamPath between given ends: add s and t, each joined to every old vertex (all graphs, n <= 5)
+OK   C17 the flawed reduction: G = one edge has no independent set of size 2, but two disjoint copies of G have two disjoint independent sets of size 2
+
+ALL OK

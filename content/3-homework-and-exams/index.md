@@ -43,6 +43,8 @@ Seven problems each in 180 minutes, in the final's format (Fri Dec 11, 8–11 am
 
 The problem types across the three tests, answer skeletons and a day-by-day plan: [[0-toolkit/10-final-review|the final exam review]].
 
+For the day before the exam: the [[3-homework-and-exams/final-last-day-review|last-day review problem set]], 57 short questions with folded answers on recurrences, dynamic programming, graph transformations and NP-hardness (with nine short reductions to write), every answer checked by script.
+
 ## Labs
 
 Each page states every problem (including the "harder problems to think about later"), with a folded hint and a folded solution that explains the idea before the details. Labs 6–8 are explained from the official solutions — every error found in them is fixed and noted on the page; labs 9a–10b had no posted solutions, so those solutions are ours, each checked against brute force and reviewed independently. Labs 11, 12a and 12b are ours as well and checked against exhaustive search, but not yet reviewed independently.

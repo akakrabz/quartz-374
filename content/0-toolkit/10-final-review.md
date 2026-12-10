@@ -127,6 +127,8 @@ The method and its traps: [[1-models-of-computation/07-undecidability|Chapter 7]
 >
 > Before writing the "⟸" direction, try your reduction on a tiny graph: two copies of $G$ do **not** work for two disjoint independent sets, and a mostly independent set with no gadget needs only half as many independent vertices.
 
+**If the graph transformations are the confusing part**, read [[0-toolkit/11-np-hardness-moves|NP-hardness: triggers and graph moves]] first: it starts each reduction from why the unchanged graph fails, lists the standard moves, and works the problems of Labs 13a, 13b and 14a.
+
 Worked in full elsewhere: [[3-homework-and-exams/hw10-np-hardness|HW10]] · [[3-homework-and-exams/hw11-more-np-hardness|HW11]] (with a section for a first NP-hardness proof) · [[3-homework-and-exams/lab-12b|Lab 12b]] · [[2-algorithms/12-np-hardness-exercises|Chapter 12 exercises]] · [[concepts/np-hardness]].
 
 ## 7. A plan, Sat Dec 5 to Thu Dec 10
@@ -140,7 +142,7 @@ The course recommends taking each practice exam under exam conditions — three 
 | **Mon Dec 7** | Undecidability: §5, then the Homework 12 solutions when they appear. Guided problem set 11 is due today. Evening: the review party (6–8 pm, Practice 1); compare the official solutions with this site's when they are posted. |
 | **Tue Dec 8** | **Practice final 2, timed**, before the last lecture (which reviews it). Grade it with [[3-homework-and-exams/final-practice-2\|the worked solutions]]; NP-hardness reps from §6 for any proof you could not finish in 20 minutes. |
 | **Wed Dec 9** | **Practice final 3, timed**, before the labs (which review it). Grade it with [[3-homework-and-exams/final-practice-3\|the worked solutions]]. Then one dynamic program and one graph reduction from the [[3-homework-and-exams/index\|Midterm 2 practice tests]], 20 minutes each. |
-| **Thu Dec 10** (Reading Day) | Finish and check the two sheets. Redo every problem from the three tests that lost points, without looking. The true/false patterns of §4 out loud. Sleep — the exam is at 8 am. |
+| **Thu Dec 10** (Reading Day) | The [[3-homework-and-exams/final-last-day-review\|last-day review problem set]] (about 90 minutes): mark what you miss and put it on the sheets. Finish and check the two sheets. Redo every problem from the three tests that lost points, without looking. The true/false patterns of §4 out loud. Sleep — the exam is at 8 am. |
 
 If one type keeps costing points, swap a review block for that type's section in the half-course reviews ([[0-toolkit/04-review-regular-and-context-free|Ch 1–5]], [[0-toolkit/05-review-turing-machines-and-undecidability|Ch 6–9]], [[0-toolkit/08-review-algorithms|algorithms]]).
 
@@ -149,7 +151,7 @@ If one type keeps costing points, swap a review block for that type's section in
 Copying is the review: write the sheets by hand from the pages below, and leave off what you already know cold.
 
 - **Sheet 1 — models of computation.** Closure properties and the class picture ([[0-toolkit/03-the-big-picture|big picture]]); the fooling-set skeleton and three fooling sets you have used; DFA and product-construction skeletons; the undecidability table of §5, Rice's conditions with the witnesses $M_{\textsf{Accept}}$ and $M_{\textsf{Reject}}$, and the standard undecidable languages ([[0-toolkit/05-review-turing-machines-and-undecidability#9-what-to-put-on-your-cheat-sheet|the Ch 6–9 list]]).
-- **Sheet 2 — algorithms.** The recurrence cases and a few solved ones; the dynamic-programming write-up skeleton and the common subproblem shapes; which graph algorithm when, with running times; the graph-reduction skeleton ([[0-toolkit/09-midterm-2-cheat-sheet|the Midterm 2 cheat sheet]] already condenses all of this, and [[0-toolkit/08-review-algorithms#11-what-to-put-on-your-cheat-sheet|its list]]); then the NP-hardness skeleton, the problems to reduce from, and the six gadgets of §6.
+- **Sheet 2 — algorithms.** The recurrence cases and a few solved ones; the dynamic-programming write-up skeleton and the common subproblem shapes; which graph algorithm when, with running times; the graph-reduction skeleton ([[0-toolkit/09-midterm-2-cheat-sheet|the Midterm 2 cheat sheet]] already condenses all of this, and [[0-toolkit/08-review-algorithms#11-what-to-put-on-your-cheat-sheet|its list]]); then the NP-hardness skeleton, the problems to reduce from, and the six gadgets of §6; a ready block for this corner of the sheet is in [[0-toolkit/11-np-hardness-moves#6-to-copy-onto-the-sheet|triggers and graph moves §6]].
 
 ### Sources for this page
 Course website pages for CS/ECE 374 A, Fall 2026 (home page and announcements, exams, exam policies and calendar), read on Dec 5, 2026: the date and time, format, cheat-sheet and device rules, the undecidability announcement, the review sessions and the lecture topics are taken from there, and the room was not yet posted. The problem types are read off the three practice finals; their solutions are this site's own and are checked by `tools/checks/exams_final.py`.
