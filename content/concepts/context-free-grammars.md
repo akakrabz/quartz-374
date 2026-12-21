@@ -1,7 +1,7 @@
 ---
 title: "Context-free grammars"
 description: "Grammars as recursive definitions of languages: the formal definition, designing a grammar with a description of every nonterminal, the two-inclusion proof that L(G) = L, and how grammars are graded."
-tags: [concept, context-free, midterm-1]
+tags: [concept, context-free]
 aliases: ["CFG", "context-free grammar", "context-free language", "CFL"]
 ---
 

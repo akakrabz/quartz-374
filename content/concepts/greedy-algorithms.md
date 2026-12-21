@@ -1,7 +1,7 @@
 ---
 title: "Greedy algorithms"
 description: "Algorithms that commit to one locally best choice and recurse on what is left: fast, usually wrong, and correct only with a proof — normally an inductive exchange argument, whose write-up template and classic pitfalls are collected here."
-tags: [concept, algorithms, greedy, midterm-2]
+tags: [concept, algorithms, greedy]
 aliases: ["greedy algorithm", "exchange argument", "inductive exchange argument", "greedy choice"]
 ---
 

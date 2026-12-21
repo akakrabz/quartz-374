@@ -1,7 +1,7 @@
 ---
 title: "Closure properties"
 description: "Which operations keep a language regular, context-free, decidable or acceptable: one table with the construction or counterexample behind every cell, and how to use closure to prove that a language is, or is not, in a class."
-tags: [concept, regular, context-free, undecidability, midterm-1]
+tags: [concept, regular, context-free, undecidability]
 aliases: ["closure property", "closed under"]
 ---
 

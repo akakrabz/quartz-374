@@ -1,7 +1,7 @@
 ---
 title: "Thompson's algorithm"
 description: "Regular expression to NFA by structural recursion: two-state gadgets for ∅, ε and single symbols, glued with ε-transitions for union, concatenation and star. Every gadget has one start and one accepting state, and the NFA has linear size."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["Thompson's construction", "regular expression to NFA"]
 ---
 

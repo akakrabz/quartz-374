@@ -1,7 +1,7 @@
 ---
 title: "Chomsky normal form"
 description: "Grammars whose rules are all A → BC or A → a (plus S → ε): every parse tree is a full binary tree, so a string of length n takes exactly 2n − 1 derivation steps. The definition, why it is useful, and the conversion algorithm step by step."
-tags: [concept, context-free, midterm-1]
+tags: [concept, context-free]
 aliases: ["CNF grammar", "CNF conversion", "Chomsky form"]
 ---
 

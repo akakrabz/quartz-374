@@ -1,7 +1,7 @@
 ---
 title: "Master theorem"
 description: "The three cases of T(n) = a T(n/b) + f(n) as a formula: Erickson's ratio form and the textbook n^(log_b a) form with the log^k extension and the regularity condition, why both are the recursion-tree level sums, a table of solved recurrences, the recurrences it cannot solve, and Akra–Bazzi for unequal splits."
-tags: [concept, algorithms, recursion, midterm-2]
+tags: [concept, algorithms, recursion]
 aliases: ["master method", "Akra–Bazzi", "Akra–Bazzi theorem", "divide-and-conquer recurrence"]
 ---
 

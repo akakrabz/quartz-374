@@ -1,7 +1,7 @@
 ---
 title: "Backtracking"
 description: "Recursive brute force over a sequence of decisions: each call makes one decision, tries every option consistent with the past, and passes on a minimal summary of the decisions made so far. How to find the recursive problem, the exam write-up, and the classic mistakes."
-tags: [concept, algorithms, backtracking, midterm-2]
+tags: [concept, algorithms, backtracking]
 aliases: ["backtracking algorithm", "recursive brute force"]
 ---
 

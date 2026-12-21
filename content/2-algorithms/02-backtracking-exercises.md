@@ -1,7 +1,7 @@
 ---
 title: "Chapter 2 exercises — Backtracking"
 description: "Solutions to selected exercises from Chapter 2 of Erickson's Algorithms: counting and weighted subset sums, text segmentation of one string and of two strings at the same indices, shortest addition chains, recursive definitions for longest common subsequence, shortest common supersequence and longest bitonic, oscillating and convex subsequences, subsequence testing and destruction, and optimal AVL, red-black and AA trees."
-tags: [exercises, algorithms, backtracking, midterm-2]
+tags: [exercises, algorithms, backtracking]
 ---
 
 *Solved exercises for [[2-algorithms/02-backtracking|Chapter 2]] · book pp. 93–96 · statements paraphrased; see the book for the originals*
@@ -539,4 +539,4 @@ Conventions below: "increasing" and "decreasing" are strict, as in [[2-algorithm
 
 ### Sources for this page
 
-Statements paraphrased from the Chapter 2 exercises of Jeff Erickson's *Algorithms* (pp. 93–96; CC BY 4.0), including the book's examples (ARTISTOIL, the BOTHEARTH/PINSTART pair, the chain for 374, PPAP). The solutions, the extra examples (dictionaries, the arrays and frequency vectors) and the remarks on greedy shortcuts are original. Every algorithm and recursive definition on this page is implemented as written and compared with brute force on all small inputs, and every number on the page is recomputed, by `tools/checks/a02x.py`.
+Statements paraphrased from the Chapter 2 exercises of Jeff Erickson's *Algorithms* (pp. 93–96; CC BY 4.0), including the book's examples (ARTISTOIL, the BOTHEARTH/PINSTART pair, the chain for 374, PPAP). The solutions, the extra examples (dictionaries, the arrays and frequency vectors) and the remarks on greedy shortcuts are original. Every algorithm and recursive definition on this page is implemented as written and compared with brute force on all small inputs, and every number on the page is recomputed, by a script.

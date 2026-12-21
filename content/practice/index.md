@@ -13,7 +13,7 @@ Knowing the definitions and being able to *produce* a DFA, a fooling set or a re
 > 4. Move on to **medium** (one exam part), then **hard** (a whole exam problem, about 20 minutes).
 > 5. A day later, redo every problem you got wrong, without looking.
 
-> [!tip] Before the final
+> [!tip] Reviewing a whole half of the course
 > Go chapter by chapter: read the chapter's *definition*, *template* and *trap* boxes, then do its easy problems and one medium. Leave the hard problems for a second pass, and write your handwritten cheat sheet from the [[0-toolkit/02-proof-templates|proof templates]] and the [[0-toolkit/04-review-regular-and-context-free|exam review]] pages.
 
 ## The tag system
@@ -44,8 +44,8 @@ Browse: [[practice/easy|all 24 easy]] · [[practice/medium|all 20 medium]] · [[
 | 7 | [[1-models-of-computation/07-undecidability\|Undecidability]] | [[practice/07-undecidability\|8 problems]] | [[practice/easy#chapter-7--undecidability\|3]] | [[practice/medium#chapter-7--undecidability\|3]] | [[practice/hard#chapter-7--undecidability\|2]] |
 | | **total** | **60** | **24** | **20** | **16** |
 
-Chapters 1–5 were the scope of Midterm 1; Chapters 6–7 (Turing machines and undecidability) are on the final. Chapters 8 and 9 have no practice pages: their material is mostly conceptual and is exercised by the true-or-false items of Chapters 6–7.
+Chapters 1–5 were the scope of Midterm 1; Chapters 6–7 (Turing machines and undecidability) were tested on the final. Chapters 8 and 9 have no practice pages: their material is mostly conceptual and is exercised by the true-or-false items of Chapters 6–7.
 
 ## How the answers were checked
 
-Every regular expression, DFA, NFA, grammar and Turing machine in a solution is checked by a script against a brute-force definition of the language, over all strings up to length 10–14 (and exactly, by DFA equivalence, wherever the language is regular). Constructions such as language transformations are checked on many random DFAs. Induction proofs were checked step by step, and every claim they prove was tested on all short strings. Every solution was also proofread in the rendered page with its hint and solution unfolded. The scripts are in `tools/practice/checks/`.
+Every regular expression, DFA, NFA, grammar and Turing machine in a solution is checked by a script against a brute-force definition of the language, over all strings up to length 10–14 (and exactly, by DFA equivalence, wherever the language is regular). Constructions such as language transformations are checked on many random DFAs. Induction proofs were checked step by step, and every claim they prove was tested on all short strings. Every solution was also proofread in the rendered page with its hint and solution unfolded.

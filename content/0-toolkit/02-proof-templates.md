@@ -1,7 +1,7 @@
 ---
 title: "Proof templates"
 description: "Every exam boilerplate on one page, in course order — string induction, write-ups for regular expressions, grammars and DFAs, structural induction, DFA correctness, product constructions, fooling sets, closure, language transformations, grammar proofs, Turing machines, diagonalization, reductions, Rice's theorem, dovetailing and Lemma 5; for algorithms, recursive-algorithm correctness and the write-ups for divide and conquer, backtracking, dynamic programming, greedy correctness, graph reductions and NP-hardness reductions — each with its source section, its rubric line and a worked problem."
-tags: [toolkit, strings, regular, context-free, turing-machines, undecidability, algorithms, recursion, backtracking, dynamic-programming, greedy, graphs, complexity, midterm-1, midterm-2]
+tags: [toolkit, strings, regular, context-free, turing-machines, undecidability, algorithms, recursion, backtracking, dynamic-programming, greedy, graphs, complexity]
 aliases: ["templates", "proof template", "exam boilerplate"]
 ---
 

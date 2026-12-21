@@ -1,7 +1,7 @@
 ---
 title: "Strings"
 description: "A string is either empty or a symbol followed by a string. That recursive definition gives Σ*, length and concatenation, the pieces of a string (prefixes, suffixes, substrings, subsequences), and the shape of every proof about strings."
-tags: [concept, strings, midterm-1]
+tags: [concept, strings]
 aliases: ["string", "alphabet", "empty string", "substring", "subsequence"]
 ---
 

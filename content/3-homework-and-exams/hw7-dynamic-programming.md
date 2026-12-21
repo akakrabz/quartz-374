@@ -1,7 +1,7 @@
 ---
 title: "HW7 — more dynamic programming, worked through"
 description: "Homework 7 (CS/ECE 374 A, Fall 2026) explained for someone new to dynamic programming: the recipe and the rubric in one page, then the longest common decreasing subsequence (anchor on the last element), the longest common palindromic subsequence (shrink two intervals from both ends), the largest orthogonally separable set of rectangles (the subproblem is a box, not a set), and broadcasting in a binary tree (a function on subtrees) — each built from the question 'what is a subproblem?' to a recurrence, an array, an order and a running time."
-tags: [homework, algorithms, dynamic-programming, midterm-2]
+tags: [homework, algorithms, dynamic-programming]
 ---
 
 *Homework 7 · CS/ECE 374 A, Fall 2026 · more dynamic programming · the method: [[2-algorithms/03-dynamic-programming|Chapter 3]], [[concepts/dynamic-programming|dynamic programming]], [[concepts/dynamic-programming-on-trees|DP on trees]] · the rubric: [[0-toolkit/06-how-exams-are-graded#12-dynamic-programming|how exams are graded §12]] · the write-up template: [[0-toolkit/02-proof-templates#20-writing-up-a-dynamic-program|proof templates §20]] · the first DP homework: [[3-homework-and-exams/hw6-dynamic-programming|HW6]]*

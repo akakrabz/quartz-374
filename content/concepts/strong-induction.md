@@ -1,7 +1,7 @@
 ---
 title: "Strong induction"
 description: "Induction with the hypothesis for every smaller object — the same proof as a smallest counterexample, justified by the well-ordering principle: the boilerplate, why weak induction is a special case, structural induction on recursively defined objects, the classic mistakes, and a checked example."
-tags: [concept, algorithms, induction, midterm-1]
+tags: [concept, algorithms, induction]
 aliases: ["strong induction", "proof by smallest counterexample", "smallest counterexample", "minimal counterexample", "well-ordering principle", "structural induction", "weak induction", "induction hypothesis"]
 ---
 

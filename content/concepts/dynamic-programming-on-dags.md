@@ -1,7 +1,7 @@
 ---
 title: "Dynamic programming on dags"
 description: "Every recurrence has a dependency dag: memoization is a depth-first search of it and dynamic programming evaluates it in postorder (reverse topological order). The model problem — longest or shortest paths in a dag in O(V + E) time — and how sequence-type dynamic programs such as LIS and edit distance are paths in dags."
-tags: [concept, algorithms, dynamic-programming, graphs, midterm-2]
+tags: [concept, algorithms, dynamic-programming, graphs]
 aliases: ["DP on dags", "longest path in a dag", "shortest path in a dag", "dependency graph", "evaluation order"]
 ---
 

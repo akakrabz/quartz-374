@@ -1,7 +1,7 @@
 ---
 title: "Notation and conventions"
 description: "Every symbol the site uses — strings, languages, regular expressions, automata, grammars, Turing machines, encodings, named languages and complexity classes — with where each is developed, how to write it by hand on an exam, the other names you will meet for the same thing, and the few places where this site departs from the book."
-tags: [toolkit, strings, regular, context-free, turing-machines, undecidability, complexity, midterm-1]
+tags: [toolkit, strings, regular, context-free, turing-machines, undecidability, complexity]
 aliases: ["notation", "symbol table", "terminology"]
 ---
 

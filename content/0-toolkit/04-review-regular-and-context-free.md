@@ -1,14 +1,14 @@
 ---
 title: "Review: regular and context-free languages (Ch 1–5)"
-description: "Exam review of Chapters 1–5, the Midterm 1 material that the final exam covers again: the five Midterm-1 problem types with how to attack and how they are graded, what to know cold in each chapter, every construction with its formula (product, subset construction with epsilon-reach, epsilon-removal, Thompson's gadgets, state elimination, reversal, half, Chomsky normal form), true/false practice, the traps that cost the most points, a cheat-sheet list and a study plan for the final."
-tags: [toolkit, strings, regular, context-free, midterm-1]
+description: "Review of Chapters 1–5 (strings, regular languages, automata, context-free languages), the material of the course's first midterm: the five problem types of its practice exams with how to attack and how they are graded, what to know cold in each chapter, every construction with its formula (product, subset construction with epsilon-reach, epsilon-removal, Thompson's gadgets, state elimination, reversal, half, Chomsky normal form), true/false practice, the traps that cost the most points, a cheat-sheet list and a study plan for the final."
+tags: [toolkit, strings, regular, context-free]
 aliases: ["Midterm 1 review", "Chapters 1–5 review"]
 ---
 
-*Scope: Chapters 1–5, the material of Midterm 1 (Mon Sep 28), which the final exam (Fri Dec 11, 8–11 am) covers again. Each section links to the chapter page that proves its claims; this page only collects. How the classes fit together: [[0-toolkit/03-the-big-picture|the big picture]].*
+*Scope: Chapters 1–5, the material of the first midterm (and again of the cumulative final). Each section links to the chapter page that proves its claims; this page only collects. How the classes fit together: [[0-toolkit/03-the-big-picture|the big picture]].*
 
 > [!recipe] How to use this page
-> Read one section, close the page, and rewrite its definitions and formulas from memory; then compare. Whatever you missed goes on your cheat sheet (§9) or into tomorrow's practice. Then work the five problem types of §1 on paper, under time.
+> Read one section, close the page, and rewrite its definitions and formulas from memory; then compare. Whatever you missed goes on your cheat sheet (§9) or into your next practice session. Then work the five problem types of §1 on paper, under time.
 
 ## 1. The exam and how to attack each problem
 
@@ -255,7 +255,7 @@ Cover the right-hand columns, answer, then check.
 
 ## 9. What to put on your cheat sheet
 
-The final allows **two** double-sided, handwritten letter sheets for the whole course, and Chapters 6–9 and the algorithms half need room too. Writing them is part of the review. For Chapters 1–5:
+Writing a summary sheet by hand is part of the review (the course allowed handwritten cheat sheets only). For Chapters 1–5:
 
 - The string-induction boilerplate and the recursive definitions of $\lvert w\rvert$, $\bullet$, $\#(a,w)$, $w^R$; the fact $(wx)^R = x^R w^R$.
 - $\varnothing$ versus $\{\varepsilon\}$, $L^+$ versus $L^*$, Arden's rule, regular-expression precedence.
@@ -268,16 +268,16 @@ The final allows **two** double-sided, handwritten letter sheets for the whole c
 - The CNF definition and the conversion steps 0–6.
 - The rubric numbers of §1 — they tell you what to write down first.
 
-## 10. A study plan for the final
+## 10. How to study this material
 
-> [!tip] From now to Dec 11
-> 1. **Until Midterm 2 (Mon Nov 9): keep it warm.** The algorithms half comes first. Once a week, do one exam-length problem from Chapters 1–5, rotating through the five types of §1 ([[practice/hard|hard practice problems]]).
-> 2. **The first two weeks after Midterm 2: rebuild, chapter by chapter.** For each of Chapters 1–5, read the chapter page's definition, template and trap boxes, rewrite its section of this page from memory, then do the chapter's easy practice problems and one medium.
-> 3. **Write the cheat sheets while you rebuild**, by hand, from §9 here and from the [[0-toolkit/02-proof-templates|proof templates]].
-> 4. **The week after: timed.** Work a Midterm 1 practice exam in 120 minutes with only your cheat sheet, and grade it yourself with the rubrics of §1. Redo every lost point a day later, without looking.
-> 5. **The last days: breadth.** The true/false table of §7, the traps of §8, and the [[0-toolkit/03-the-big-picture|big picture]] — then the same routine for [[0-toolkit/05-review-turing-machines-and-undecidability|Chapters 6–9]].
+> [!tip] A routine
+> 1. **Rebuild, chapter by chapter.** For each of Chapters 1–5, read the chapter page's definition, template and trap boxes, rewrite its section of this page from memory, then do the chapter's easy practice problems and one medium.
+> 2. **Write the summary sheet while you rebuild**, by hand, from §9 here and from the [[0-toolkit/02-proof-templates|proof templates]].
+> 3. **Keep it warm.** Do one exam-length problem from Chapters 1–5 at a time, rotating through the five types of §1 ([[practice/hard|hard practice problems]]).
+> 4. **Timed.** Work a [[3-homework-and-exams/index|first-midterm practice exam]] in 120 minutes with only your sheet, and grade it yourself with the rubrics of §1. Redo every lost point a day later, without looking.
+> 5. **Breadth.** The true/false table of §7, the traps of §8, and the [[0-toolkit/03-the-big-picture|big picture]] — then the same routine for [[0-toolkit/05-review-turing-machines-and-undecidability|Chapters 6–9]].
 
 Related: [[0-toolkit/03-the-big-picture|the big picture]] · [[0-toolkit/05-review-turing-machines-and-undecidability|review of Chapters 6–9]] · [[0-toolkit/06-how-exams-are-graded|how exams are graded]] · [[practice/index|practice problems]]
 
 ### Sources for this page
-Erickson, *Models of Computation*, Chapters 1–5, summarized in our own words, with the book's numbering; every definition, formula and result here follows the chapter page it links to. Exam format and rubrics: CS/ECE 374 A (Fall 2026) course website and Midterm 1 practice exams, paraphrased. The study plan, the cheat-sheet list and the true/false items are original. The construction formulas (product accepting sets, $\varepsilon$-removal, subset construction, both versions of Thompson's star gadget, the elimination rule, reversal and half) are checked on hundreds of random machines and on every small expression, and so are the true/false witnesses ($\{\mathtt{0}^{2^n}\}^* = \mathtt{0}^*$, the fooling set for $\{\mathtt{0}^n\mathtt{1}\mathtt{0}^n\mathtt{1}\}$) and the fooling-set table, by `tools/checks/toolkit_2.py`.
+Erickson, *Models of Computation*, Chapters 1–5, summarized in our own words, with the book's numbering; every definition, formula and result here follows the chapter page it links to. Exam format and rubrics: CS/ECE 374 A (Fall 2026) course website and Midterm 1 practice exams, paraphrased. The study routine, the cheat-sheet list and the true/false items are original. The construction formulas (product accepting sets, $\varepsilon$-removal, subset construction, both versions of Thompson's star gadget, the elimination rule, reversal and half) are checked on hundreds of random machines and on every small expression, and so are the true/false witnesses ($\{\mathtt{0}^{2^n}\}^* = \mathtt{0}^*$, the fooling set for $\{\mathtt{0}^n\mathtt{1}\mathtt{0}^n\mathtt{1}\}$) and the fooling-set table, by a script.

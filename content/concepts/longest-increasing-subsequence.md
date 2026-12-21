@@ -1,7 +1,7 @@
 ---
 title: "Longest increasing subsequence"
 description: "The length of a longest strictly increasing subsequence of A[1..n], two ways: LISbigger(i, j) (is the next element in?) and LISfirst(i) (what comes next?) — the exponential backtracking recurrences of Chapter 2 and their O(n^2) dynamic programs from Chapter 3."
-tags: [concept, algorithms, backtracking, dynamic-programming, midterm-2]
+tags: [concept, algorithms, backtracking, dynamic-programming]
 aliases: ["LIS", "LISbigger", "LISfirst", "longest increasing subsequence problem"]
 ---
 

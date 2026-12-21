@@ -1,7 +1,7 @@
 ---
 title: "All-pairs shortest paths"
 description: "Computing dist(u, v) and pred(u, v) for every pair of vertices of a weighted directed graph: the two V × V output arrays, the algorithms (V single-source runs, Johnson, the dynamic programs, min-plus matrix powers, Floyd–Warshall) with their running times, and how to choose one."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["APSP", "all pairs shortest paths", "distance matrix", "min-plus matrix multiplication", "min-plus product", "funny matrix multiplication"]
 ---
 

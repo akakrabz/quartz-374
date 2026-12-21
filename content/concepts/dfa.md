@@ -1,7 +1,7 @@
 ---
 title: "DFA (deterministic finite automaton)"
 description: "A one-pass, constant-memory algorithm: the tuple (Σ, Q, s, A, δ) with a total transition function, the extended transition function δ*, how to design a DFA with mnemonic state names, and what loses points."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["DFA", "DFAs", "deterministic finite automaton", "deterministic finite-state automaton", "finite-state machine"]
 ---
 

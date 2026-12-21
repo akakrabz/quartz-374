@@ -1,7 +1,7 @@
 ---
 title: "Languages"
 description: "A language is any set of strings — a yes/no problem. Union, concatenation and Kleene star build new languages; their algebra (Lemmas 2.1–2.3, Arden's rule), and why ∅, {ε} and ε are three different things."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["language", "formal language", "Kleene star", "Kleene plus", "concatenation of languages"]
 ---
 

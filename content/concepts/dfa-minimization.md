@@ -1,7 +1,7 @@
 ---
 title: "DFA minimization"
 description: "Moore's table-filling algorithm: mark the distinguishable pairs of states, pass after pass, until nothing changes, then merge what is left — the result is the unique smallest DFA for the language."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["Moore's algorithm", "table-filling algorithm", "minimal DFA"]
 ---
 

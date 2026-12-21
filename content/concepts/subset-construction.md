@@ -1,7 +1,7 @@
 ---
 title: "Subset construction"
 description: "NFA to DFA: the DFA's states are sets of NFA states. The book's version with ε-transitions, the incremental table you build by hand, and why the result can have exponentially many states."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["powerset construction", "NFA to DFA", "determinization"]
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: "How exams are graded"
-description: "Exam dates, scope, policies and cheat-sheet rules; the Midterm 1 and Midterm 2 formats; and a paraphrase of every standard rubric — induction, regular expressions and grammars, DFAs and NFAs, fooling sets, language transformations, diagonalization, reductions, Rice's theorem, recursive algorithms, dynamic programming, graph reductions and NP-hardness — with what loses points, the matching template and a worked problem for each."
-tags: [toolkit, strings, regular, context-free, undecidability, algorithms, midterm-1, midterm-2]
+description: "What each Fall 2026 exam covered, the exam policies and cheat-sheet rules; the Midterm 1 and Midterm 2 formats; and a paraphrase of every standard rubric — induction, regular expressions and grammars, DFAs and NFAs, fooling sets, language transformations, diagonalization, reductions, Rice's theorem, recursive algorithms, dynamic programming, graph reductions and NP-hardness — with what loses points, the matching template and a worked problem for each."
+tags: [toolkit, strings, regular, context-free, undecidability, algorithms]
 aliases: ["rubrics", "grading rubrics", "exam rubrics", "exam format"]
 ---
 
 *Toolkit · reference page · the course's standard rubrics, paraphrased — the course website is authoritative.*
 
 > [!warning] A paraphrase, not the rubrics themselves
-> Everything on this page paraphrases the CS/ECE 374 A (Fall 2026) course website: its exam schedule, the Midterm 1 practice exams and the standard grading rubrics. The course website is authoritative. Where this page disagrees with it, or with the instructions printed on an exam, they win.
+> Everything on this page paraphrases the CS/ECE 374 A (Fall 2026) course website: its exam pages, the Midterm 1 practice exams and the standard grading rubrics. The course website is authoritative. Where this page disagrees with it, or with the instructions printed on an exam, they win.
 
 ## 1. All rubrics at a glance
 
@@ -33,17 +33,17 @@ Each standard rubric is out of 10 points.
 
 ## 2. Exams and cheat sheets
 
-| exam | when | covers | cheat sheet |
-|---|---|---|---|
-| Midterm 1, "Models of computation" | Mon Sep 28, 2026 (done) | induction on strings and languages, regular languages and regular expressions, DFAs, NFAs, fooling sets, regular language transformations, context-free languages and grammars (Chapters 1–5); no Turing machines | one sheet |
-| Midterm 2, "Algorithms" | Mon Nov 9, 2026, 7–9 pm (conflict exam Tue Nov 10) | Homeworks 5–9 plus the *interface* of the algorithms introduced on Nov 3 (Bellman–Ford, Floyd–Warshall): recursion, divide and conquer, backtracking, dynamic programming (including tree-shaped and on dags), graphs, whatever-first search (traversal, connectivity, reachability), depth-first search, topological sort, shortest paths — [[2-algorithms/index\|Algorithms]] Chapters 1–3, 5, 6, 8 and Floyd–Warshall from 9; not greedy algorithms, MSTs, flows or NP-hardness | one sheet |
-| Final exam, "Everything" | Fri Dec 11, 2026, 8–11 am | everything, including Models Chapters 6–9 and NP-hardness (Algorithms Chapter 12), which are tested only here — review: [[0-toolkit/10-final-review\|the final exam review]] | two sheets |
+| exam | covered | cheat sheet |
+|---|---|---|
+| Midterm 1, "Models of computation" | induction on strings and languages, regular languages and regular expressions, DFAs, NFAs, fooling sets, regular language transformations, context-free languages and grammars (Chapters 1–5); no Turing machines | one sheet |
+| Midterm 2, "Algorithms" | Homeworks 5–9 plus the *interface* of Bellman–Ford and Floyd–Warshall: recursion, divide and conquer, backtracking, dynamic programming (including tree-shaped and on dags), graphs, whatever-first search (traversal, connectivity, reachability), depth-first search, topological sort, shortest paths — [[2-algorithms/index\|Algorithms]] Chapters 1–3, 5, 6, 8 and Floyd–Warshall from 9; not greedy algorithms, MSTs, flows or NP-hardness | one sheet |
+| Final exam, "Everything" | everything, including Models Chapters 6–9 and NP-hardness (Algorithms Chapter 12), which are tested only here — review: [[0-toolkit/10-course-review\|the whole-course review]] | two sheets |
 
 A cheat sheet is a double-sided letter-size sheet (two single-sided sheets also count as one), and it must be **handwritten** by you, on paper.
 
 **Exam policies** (course website): closed everything except the cheat sheet; each problem takes about 20 minutes and is "much closer in difficulty to lab problems than homework"; every algorithm needs a running time; a faster correct algorithm is worth more than a slower correct one, and a slower correct one more than a faster incorrect one; a greedy algorithm needs a formal proof of correctness or earns nothing; other proofs are needed only when a problem says ***prove*** or ***justify***; write English specifications (above all for dynamic programs), never code.
 
-**Midterm 2's format**, from the Fall 2025 practice exams and exam: **5 problems in 120 minutes** — short answers (solve three recurrences; give the memoization structure, evaluation order and running time for a given recurrence; draw a small graph with stated properties or mark a search tree on a given one), then dynamic programming (often with a part (a): *show that the obvious greedy strategy fails*), divide and conquer, and graph reductions. Problem types, recipes, drills and a study plan: [[0-toolkit/08-review-algorithms|the Midterm 2 review]]. **The final's format** matches its three practice exams (the course says the real exam will): **7 problems in 180 minutes** — two true/false problems, a regular-language problem (DFA, regular expression, fooling set), an NP-hardness proof (a choice of two), and three algorithm problems (dynamic programming, graph reductions, recursion on trees); undecidability appears as true/false, multiple-choice or short-answer items. Types, worked practice tests and a plan: [[0-toolkit/10-final-review|the final exam review]].
+**Midterm 2's format**, from the Fall 2025 practice exams and exam: **5 problems in 120 minutes** — short answers (solve three recurrences; give the memoization structure, evaluation order and running time for a given recurrence; draw a small graph with stated properties or mark a search tree on a given one), then dynamic programming (often with a part (a): *show that the obvious greedy strategy fails*), divide and conquer, and graph reductions. Problem types, recipes and drills: [[0-toolkit/08-review-algorithms|the algorithms review]]. **The final's format** matches its three practice exams (the course says the real exam will): **7 problems in 180 minutes** — two true/false problems, a regular-language problem (DFA, regular expression, fooling set), an NP-hardness proof (a choice of two), and three algorithm problems (dynamic programming, graph reductions, recursion on trees); undecidability appears as true/false, multiple-choice or short-answer items. Types, worked practice tests and a plan: [[0-toolkit/10-course-review|the whole-course review]].
 
 ## 3. The Midterm 1 format
 
@@ -162,7 +162,7 @@ Before handing in, run the construction on the edge cases the rubric names: $L =
 
 ## 9. Undecidability
 
-Chapters 6–9 are tested on the final exam only. An undecidability proof is graded with the rubric of its method.
+Chapters 6–9 were tested only on the final exam. An undecidability proof is graded with the rubric of its method.
 
 ### Diagonalization
 
@@ -263,7 +263,7 @@ One rubric covers **divide and conquer and backtracking** alike.
 
 ## 14. NP-hardness
 
-Lectured from November 10 and tested on the final, not on Midterm 2. To prove a problem $Y$ NP-hard, reduce a known NP-hard problem $X$ **to** $Y$.
+Tested on the final, not on Midterm 2. To prove a problem $Y$ NP-hard, reduce a known NP-hard problem $X$ **to** $Y$.
 
 | points | for |
 |---|---|
@@ -287,4 +287,4 @@ A structurally sound but incorrect reduction with half of the proof right is wor
 Related: [[0-toolkit/02-proof-templates|proof templates]] · [[0-toolkit/01-notation-and-conventions|notation and conventions]] · [[0-toolkit/03-the-big-picture|the big picture]]
 
 ### Sources for this page
-Exam dates and scope, the cheat-sheet rules, the Midterm 1 format (from its practice exams), the Midterm 2 format (from the public Fall 2025 practice exams and exam) and the standard rubrics (including the recursive-algorithm, dynamic-programming, graph-reduction and NP-hardness rubrics of §11–14), the exam policies come from the CS/ECE 374 A (Fall 2026) course website and are paraphrased here; the website is authoritative. The "what loses points" lists collect the traps of the chapter and concept pages linked from each section.
+Exam scope, the cheat-sheet rules, the Midterm 1 format (from its practice exams), the Midterm 2 format (from the public Fall 2025 practice exams and exam) and the standard rubrics (including the recursive-algorithm, dynamic-programming, graph-reduction and NP-hardness rubrics of §11–14), the exam policies come from the CS/ECE 374 A (Fall 2026) course website and are paraphrased here; the website is authoritative. The "what loses points" lists collect the traps of the chapter and concept pages linked from each section.

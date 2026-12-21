@@ -1,7 +1,7 @@
 ---
 title: "Linear-time selection"
 description: "Find the k-th smallest of n unsorted elements in O(n) worst-case time: quickselect with the median-of-medians pivot (blocks of 5), the recurrence T(n) ≤ T(n/5) + T(7n/10) + O(n), why blocks of 3 fail, and how to use selection as a black box."
-tags: [concept, algorithms, recursion, midterm-2]
+tags: [concept, algorithms, recursion]
 aliases: ["selection", "median of medians", "MomSelect", "quickselect", "BFPRT", "k-th smallest element", "median finding"]
 ---
 

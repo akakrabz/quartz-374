@@ -1,7 +1,7 @@
 ---
 title: "Shortest paths"
 description: "Single-source shortest paths in a weighted directed graph: distances, shortest-path trees, negative edges and negative cycles, tense edges and relaxation, and Ford's generic algorithm, of which breadth-first search, DagSSSP, Dijkstra and Bellman–Ford are the four instances."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["SSSP", "single-source shortest paths", "shortest-path tree", "shortest path tree", "relaxation", "tense edge", "negative cycle", "Ford's algorithm", "FordSSSP"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Recursive automata"
 description: "NFAs that can call each other, and themselves, with a stack of return states: the machine model for context-free languages, and the two conversions between recursive automata and grammars (Lemmas 5.5 and 5.6)."
-tags: [concept, context-free, midterm-1]
+tags: [concept, context-free]
 aliases: ["recursive automaton", "recursive state machine"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Practice — Chapter 2: Regular languages"
 description: "8 practice problems (3 easy, 3 medium, 2 hard) on languages and regular expressions: ∅ versus {ε}, concatenation and star of small languages, reading and writing regular expressions with explanations, equivalence with witnesses, Arden's rule, and a structural induction on regular expressions, each with a folded hint and a worked solution."
-tags: [practice, regular, midterm-1]
+tags: [practice, regular]
 chapter: 2
 ---
 
@@ -302,6 +302,6 @@ Work each problem on paper first. Open the **hint** only when stuck, and the **s
 > **Answer.** (a) $(\mathtt{01})^*(\varepsilon+\mathtt{0}+\mathtt{01}) + (\mathtt{01})^*(\varepsilon+\mathtt{1})\equiv(\mathtt{01})^*(\varepsilon+\mathtt{0}+\mathtt{1})$: some copies of $\mathtt{01}$, then at most one more symbol. (b) Structural induction with the set identities $\textsf{Pre}(A\cup B) = \textsf{Pre}(A)\cup\textsf{Pre}(B)$, $\textsf{Pre}(AB) = \textsf{Pre}(A)\cup A\,\textsf{Pre}(B)$ for $B\ne\varnothing$, and $\textsf{Pre}(A^*) = A^*\,\textsf{Pre}(A)$ for $A\ne\varnothing$. (c) Through Lemma 2.4, in the cases $ST$ and $S^*$; $R = \mathtt{0}\varnothing$ and $R = \varnothing^*$ break the extended definition.
 
 ### Sources for this page
-The problems are original or classic exercise types restated in our own words: identities from Lemmas 2.1–2.2 on small languages (2.1); reading and writing regular expressions in the style of [[1-models-of-computation/02-regular-languages#23-regular-languages-and-regular-expressions|§2.3]] (2.2–2.4, 2.7); equivalence and non-equivalence with witnesses (2.5, where (b) is the classic sliding identity); a three-equation system solved with Arden's rule (2.6); and a structural recursion on expressions in the spirit of the book's reversal example and Lemmas 2.4–2.5 (2.8). None is taken from a course exam or homework. Every regular expression is compared exactly, by automaton equivalence, with an automaton built independently from the English description; every identity and counterexample is checked on all short strings; and the construction of 2.8 is verified on every $\varnothing$-free expression of size at most 6, all in `tools/practice/checks/ch02.py`.
+The problems are original or classic exercise types restated in our own words: identities from Lemmas 2.1–2.2 on small languages (2.1); reading and writing regular expressions in the style of [[1-models-of-computation/02-regular-languages#23-regular-languages-and-regular-expressions|§2.3]] (2.2–2.4, 2.7); equivalence and non-equivalence with witnesses (2.5, where (b) is the classic sliding identity); a three-equation system solved with Arden's rule (2.6); and a structural recursion on expressions in the spirit of the book's reversal example and Lemmas 2.4–2.5 (2.8). None is taken from a course exam or homework. Every regular expression is compared exactly, by automaton equivalence, with an automaton built independently from the English description; every identity and counterexample is checked on all short strings; and the construction of 2.8 is verified on every $\varnothing$-free expression of size at most 6, all in a script.
 
 *Previous: [[practice/01-strings|Chapter 1 practice]] · next: [[practice/03-finite-state-machines|Chapter 3 practice]] · [[practice/index|all practice]]*

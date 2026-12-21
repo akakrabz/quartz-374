@@ -1,7 +1,7 @@
 ---
 title: "Memoization"
 description: "Store the value of every recursive call the first time it is computed and look it up afterwards: the step that turns an exponential backtracking algorithm into a polynomial one, and how memoized recursion differs from deliberate table filling."
-tags: [concept, algorithms, dynamic-programming, midterm-2]
+tags: [concept, algorithms, dynamic-programming]
 aliases: ["memoisation", "memoized recursion", "memo table", "top-down dynamic programming"]
 ---
 

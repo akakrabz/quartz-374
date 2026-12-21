@@ -1,7 +1,7 @@
 ---
 title: "Myhill–Nerode theorem"
 description: "The minimum number of states of a DFA for L equals the size of the largest fooling set for L and the number of classes of the equivalence relation ≡_L — which is why fooling-set proofs always exist and why the minimal DFA is unique."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["Myhill-Nerode", "Nerode equivalence", "equivalence classes of a language"]
 ---
 

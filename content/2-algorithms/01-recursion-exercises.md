@@ -1,7 +1,7 @@
 ---
 title: "Chapter 1 exercises — Recursion"
 description: "Solutions to selected exercises from Chapter 1 of Erickson's Algorithms: non-recursive Tower of Hanoi algorithms, the Baguenaudier, the Towers of Pisa, restricted Hanoi puzzles, recursion-tree recurrences, pancake sorting, median-of-three quicksort, StoogeSort, Cruel and Unusual, and counting inversions."
-tags: [exercises, algorithms, recursion, midterm-2]
+tags: [exercises, algorithms, recursion]
 ---
 
 *Solved exercises for [[2-algorithms/01-recursion|Chapter 1]] · book pp. 44–70 · statements paraphrased; see the book for the originals*
@@ -806,4 +806,4 @@ Stacks are written top to bottom; "flip $k$" reverses the top $k$ pancakes.
 
 ### Sources for this page
 
-Statements paraphrased from Exercises 1–13 of Chapter 1 of Jeff Erickson's *Algorithms* (pp. 44–51; CC BY 4.0), with the book's examples (the 21-move Baguenaudier sequence, Figure 1.17 of the Towers of Pisa, the code of RulerHanoi, StoogeSort, Cruel and Unusual). The solutions and the extra examples are original. Corrections to the book: the move direction in RulerHanoi (1.1(d)), the ambiguous rule in 1.1(b), the remark in 1.5(a), and "smaller … smaller" in 1.10(a). Everything is checked by `tools/checks/a01x.py`: the four non-recursive Hanoi algorithms are simulated against the recursive one for $n \le 12$ (and the printed RulerHanoi is shown to fail); every move sequence on the page is simulated, its legality checked and its moves counted; optimality claims are confirmed by breadth-first search over all positions; the recurrences are evaluated numerically, at exact powers and with floors, against their closed forms or bounds; and the sorting and counting algorithms are run against brute force on all small inputs.
+Statements paraphrased from Exercises 1–13 of Chapter 1 of Jeff Erickson's *Algorithms* (pp. 44–51; CC BY 4.0), with the book's examples (the 21-move Baguenaudier sequence, Figure 1.17 of the Towers of Pisa, the code of RulerHanoi, StoogeSort, Cruel and Unusual). The solutions and the extra examples are original. Corrections to the book: the move direction in RulerHanoi (1.1(d)), the ambiguous rule in 1.1(b), the remark in 1.5(a), and "smaller … smaller" in 1.10(a). Everything is checked by a script: the four non-recursive Hanoi algorithms are simulated against the recursive one for $n \le 12$ (and the printed RulerHanoi is shown to fail); every move sequence on the page is simulated, its legality checked and its moves counted; optimality claims are confirmed by breadth-first search over all positions; the recurrences are evaluated numerically, at exact powers and with floors, against their closed forms or bounds; and the sorting and counting algorithms are run against brute force on all small inputs.

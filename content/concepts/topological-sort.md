@@ -1,7 +1,7 @@
 ---
 title: "Topological sort"
 description: "An order of the vertices of a dag in which every edge points forward: one exists exactly when the graph is acyclic, and the reverse of any depth-first postorder is one, computed in O(V + E) time — explicitly into an array, or implicitly by doing the work as each vertex finishes."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["topological order", "topological ordering", "reverse postorder", "TopologicalSort"]
 ---
 

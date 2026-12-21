@@ -1,7 +1,7 @@
 ---
 title: "Divide and conquer"
 description: "Split an instance into independent smaller instances of the same problem, solve them recursively, combine the answers: the pattern behind mergesort, quicksort, linear-time selection, Karatsuba multiplication and repeated squaring, with the rubric's write-up format and their recurrences."
-tags: [concept, algorithms, recursion, midterm-2]
+tags: [concept, algorithms, recursion]
 aliases: ["divide-and-conquer algorithm", "D&C", "recursive-algorithm rubric"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Dynamic programming"
 description: "Recursion without repetition: specify a recursive function in English, write its recurrence, and evaluate it once per subproblem in an order that respects the dependencies — with the rubric's write-up format and a worked example."
-tags: [concept, algorithms, dynamic-programming, midterm-2]
+tags: [concept, algorithms, dynamic-programming]
 aliases: ["DP", "dynamic program", "smart recursion", "dynamic programming rubric"]
 ---
 

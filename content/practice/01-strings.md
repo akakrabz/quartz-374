@@ -1,7 +1,7 @@
 ---
 title: "Practice — Chapter 1: Strings"
 description: "8 practice problems (3 easy, 3 medium, 2 hard) on strings and string induction: unfolding recursive definitions, substrings versus subsequences, a proof with a missing case, reversal with an accumulator, rotation, and two exam-length proofs about newly defined functions, each with a folded hint and a worked solution."
-tags: [practice, strings, midterm-1]
+tags: [practice, strings]
 chapter: 1
 ---
 
@@ -369,6 +369,6 @@ Work each problem on paper first. Open the **hint** only when stuck, and the **s
 > **Answer.** (a) Three cases; only $w = \mathtt{1}x$ uses the hypothesis: $\textsf{val}(\mathtt{0}\cdot\textsf{inc}(x)) = 2(\textsf{val}(x)+1) = \textsf{val}(\mathtt{1}x) + 1$. (b) Three cases; for $w = \mathtt{1}x$, $\lvert\textsf{inc}(w)\rvert = 1 + \lvert\textsf{inc}(x)\rvert$, and $w$ is all 1s exactly when $x$ is.
 
 ### Sources for this page
-The problems are original or classic exercise types restated in our own words. Problems 1.1 and 1.4 use the classic accumulator version of reversal; 1.2 and 1.5 test the definitions of [[1-models-of-computation/01-strings#15-indices-substrings-and-subsequences|§1.5]]; 1.3 is built on the three-case split of [[1-models-of-computation/01-strings#14-more-than-one-path-up-the-mountain|§1.4]]; and the functions $\textsf{rot}$, $\textsf{zig}$ and $\textsf{inc}$ (1.6–1.8) are new, in the style of the book's Chapter 1 exercises and of the exams' induction problem. None is taken from a course exam or homework. Every identity, every line of every proof and every example is checked by brute force over all short strings (lengths up to 8–12) in `tools/practice/checks/ch01.py`.
+The problems are original or classic exercise types restated in our own words. Problems 1.1 and 1.4 use the classic accumulator version of reversal; 1.2 and 1.5 test the definitions of [[1-models-of-computation/01-strings#15-indices-substrings-and-subsequences|§1.5]]; 1.3 is built on the three-case split of [[1-models-of-computation/01-strings#14-more-than-one-path-up-the-mountain|§1.4]]; and the functions $\textsf{rot}$, $\textsf{zig}$ and $\textsf{inc}$ (1.6–1.8) are new, in the style of the book's Chapter 1 exercises and of the exams' induction problem. None is taken from a course exam or homework. Every identity, every line of every proof and every example is checked by brute force over all short strings (lengths up to 8–12) in a script.
 
 *Next: [[practice/02-regular-languages|Chapter 2 practice]] · [[practice/index|all practice]]*

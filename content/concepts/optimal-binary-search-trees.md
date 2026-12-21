@@ -1,7 +1,7 @@
 ---
 title: "Optimal binary search trees"
 description: "Sorted keys with search frequencies: build the binary search tree with the least total search cost by an interval recurrence over the choice of root — O(n^2) subproblems, O(n^3) time — and why the most frequent key need not be the root."
-tags: [concept, algorithms, dynamic-programming, midterm-2]
+tags: [concept, algorithms, dynamic-programming]
 aliases: ["optimal BST", "OptCost", "optimal search tree"]
 ---
 

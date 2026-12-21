@@ -1,7 +1,7 @@
 ---
 title: "Induction on strings"
 description: "The proof pattern behind every claim about strings: an arbitrary string, a hypothesis for every shorter string, and cases that mirror the recursive definition — the graded template, its variations, and a worked example."
-tags: [concept, strings, midterm-1]
+tags: [concept, strings]
 aliases: ["string induction", "strong induction on strings"]
 ---
 

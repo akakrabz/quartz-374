@@ -1,7 +1,7 @@
 ---
 title: "Dijkstra's algorithm"
 description: "Best-first search for shortest paths: a priority queue keyed by tentative distance. With non-negative weights each vertex is extracted once, in increasing order of distance, and the algorithm runs in O(E log V) time with a binary heap; with negative edges the simplified version fails and the re-inserting version can take exponential time."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["Dijkstra", "Dijkstra's algorithm", "NonnegativeDijkstra"]
 ---
 

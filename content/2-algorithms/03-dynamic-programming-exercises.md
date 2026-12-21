@@ -1,12 +1,12 @@
 ---
 title: "Chapter 3 exercises — Dynamic Programming"
 description: "Solutions to Exercises 3.1–3.10 of Erickson's Algorithms in the dynamic-programming rubric's format: change-making where greedy fails, text-segmentation variants, maximum subarray sums and products and five variants, optimal subsequences and supersequences, shuffles, counting and costing subsequence occurrences, forward-and-backward substrings, palindromes, and back-and-forth subsequences."
-tags: [exercises, algorithms, dynamic-programming, midterm-2]
+tags: [exercises, algorithms, dynamic-programming]
 ---
 
 *Solved exercises for [[2-algorithms/03-dynamic-programming|Chapter 3]] · book pp. 123–130 · statements paraphrased; see the book for the originals*
 
-These are Exercises 3.1–3.10, the sequence and array problems that open the chapter's exercises, with most of their parts. Skipped: 3.7(c) and 3.9(f), which are marked ♥ (particularly challenging); 3.5(i), the longest common increasing subsequence, is omitted until the related homework is due. Every [[concepts/dynamic-programming|dynamic program]] is written the way the rubric of [[2-algorithms/03-dynamic-programming#34-the-pattern-smart-recursion|§3.4]] grades it: a named function with an English description of its value and the call that answers the problem, the recurrence with its base cases, the [[concepts/memoization|memoization]] structure, the evaluation order, and the running time. Three of the book's examples are wrong as printed (in 3.6(b), 3.9(e) and 3.10) and 3.7(d) has its indices swapped; each is pointed out where it occurs. Write your own answer before opening a solution.
+These are Exercises 3.1–3.10, the sequence and array problems that open the chapter's exercises, with most of their parts. Skipped: 3.7(c) and 3.9(f), which are marked ♥ (particularly challenging); 3.5(i), the longest common increasing subsequence, is omitted (it overlapped a homework problem). Every [[concepts/dynamic-programming|dynamic program]] is written the way the rubric of [[2-algorithms/03-dynamic-programming#34-the-pattern-smart-recursion|§3.4]] grades it: a named function with an English description of its value and the call that answers the problem, the recurrence with its base cases, the [[concepts/memoization|memoization]] structure, the evaluation order, and the running time. Three of the book's examples are wrong as printed (in 3.6(b), 3.9(e) and 3.10) and 3.7(d) has its indices swapped; each is pointed out where it occurs. Write your own answer before opening a solution.
 
 ## Exercise 3.1 — Making change in Nadiria
 
@@ -333,7 +333,7 @@ All five solutions use the prefix sums $P[0] = 0$ and $P[j] = P[j-1] + A[j]$, so
 >
 > (h) the length of a longest **double-increasing** subsequence: $X[i] > X[i-2]$ for all $i > 2$ (a perfect shuffle of two increasing sequences).
 >
-> The book's hint: exactly one of these problems can be solved in $O(n)$ time by a greedy algorithm. Part (i), the longest common increasing subsequence of two arrays, is omitted until the related homework is due.
+> The book's hint: exactly one of these problems can be solved in $O(n)$ time by a greedy algorithm. Part (i), the longest common increasing subsequence of two arrays, is omitted (it overlapped a homework problem).
 
 ### (a) Longest common subsequence
 
@@ -806,4 +806,4 @@ All five solutions use the prefix sums $P[0] = 0$ and $P[j] = P[j-1] + A[j]$, so
 
 ### Sources for this page
 
-Exercises 3.1–3.10 of Jeff Erickson, *Algorithms* (2019), pp. 123–130 (CC BY 4.0), paraphrased; the solutions are ours. The book's examples are kept wherever they test an algorithm. Three of them are wrong as printed — the length of the first unary string in 3.6(b), the palindrome count in 3.9(e), and the answer and sample sequence in 3.10 — and 3.7(d) states the occurrence condition with $X$ and $Y$ exchanged. Every recurrence on this page, in its stated evaluation order, and every number is checked by `tools/checks/a03x.py` against brute force on all small inputs and on random ones.
+Exercises 3.1–3.10 of Jeff Erickson, *Algorithms* (2019), pp. 123–130 (CC BY 4.0), paraphrased; the solutions are ours. The book's examples are kept wherever they test an algorithm. Three of them are wrong as printed — the length of the first unary string in 3.6(b), the palindrome count in 3.9(e), and the answer and sample sequence in 3.10 — and 3.7(d) states the occurrence condition with $X$ and $Y$ exchanged. Every recurrence on this page, in its stated evaluation order, and every number is checked by a script against brute force on all small inputs and on random ones.

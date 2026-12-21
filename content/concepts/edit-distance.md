@@ -1,7 +1,7 @@
 ---
 title: "Edit distance"
 description: "The minimum number of letter insertions, deletions and substitutions that transform one string into another: alignments, the three-case recurrence on pairs of prefixes, the O(mn) table, and how to read an optimal alignment back out of it."
-tags: [concept, algorithms, dynamic-programming, midterm-2]
+tags: [concept, algorithms, dynamic-programming]
 aliases: ["Levenshtein distance", "string alignment", "EditDistance"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Parse trees and ambiguity"
 description: "A parse tree records how a grammar builds a string; a grammar is ambiguous when some string has two parse trees. How to show ambiguity, how to remove it, and why it matters for meaning but not for the language."
-tags: [concept, context-free, midterm-1]
+tags: [concept, context-free]
 aliases: ["parse tree", "ambiguous grammar", "inherently ambiguous", "leftmost derivation"]
 ---
 

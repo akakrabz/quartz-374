@@ -1,7 +1,7 @@
 ---
 title: "Recursion trees"
 description: "Solve a divide-and-conquer recurrence by adding up its recursion tree level by level: decreasing level sums mean the root dominates, equal sums mean levels times level sum, increasing sums mean the leaves dominate. With the n^d shortcut, floors and ceilings, and recurrences that fit none of the cases."
-tags: [concept, algorithms, recursion, midterm-2]
+tags: [concept, algorithms, recursion]
 aliases: ["recursion tree", "recursion-tree method", "solving recurrences", "level sums"]
 ---
 

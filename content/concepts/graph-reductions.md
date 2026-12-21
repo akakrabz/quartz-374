@@ -1,7 +1,7 @@
 ---
 title: "Graph reductions"
 description: "Solving a problem by building a graph from its input and calling a standard graph algorithm as a black box — the four-part write-up the course's graph-reduction rubric grades, its common mistakes, and the trick of putting extra state into the vertices."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["graph reduction", "graph-reduction rubric", "flood fill", "reduction to reachability"]
 ---
 

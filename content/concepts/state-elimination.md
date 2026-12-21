@@ -1,7 +1,7 @@
 ---
 title: "State elimination"
 description: "NFA (or DFA) to regular expression: label the edges with expressions and remove states one at a time, replacing every detour through a state by an expression. The rule, a by-hand recipe, a tiny example, and the exponential blow-up."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["NFA to regular expression", "DFA to regular expression", "expression automaton", "McNaughton-Yamada algorithm"]
 ---
 

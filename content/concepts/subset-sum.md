@@ -1,7 +1,7 @@
 ---
 title: "Subset sum"
 description: "Does some subset of X[1..n] sum to T? The include/exclude backtracking recursion (O(2^n)), constructing the subset, the O(nT) dynamic program, and the base-case and description traps."
-tags: [concept, algorithms, backtracking, dynamic-programming, midterm-2]
+tags: [concept, algorithms, backtracking, dynamic-programming]
 aliases: ["SubsetSum", "subset-sum problem"]
 ---
 

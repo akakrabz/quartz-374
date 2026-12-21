@@ -1,7 +1,7 @@
 ---
 title: "Worked problem — Induction on a recursive string function"
 description: "A new recursive function sort moves every 1 of a binary string to the end. Part (a) proves that it keeps the length, with three cases that mirror the definition; part (b) proves that sorting twice changes nothing — a proof that gets stuck until a small lemma about sort(y•1) is proved first."
-tags: [problem, strings, midterm-1]
+tags: [problem, strings]
 ---
 
 *Problem · style of the Midterm 1 induction problem (a newly defined recursive string function) · uses [[1-models-of-computation/01-strings#13-induction-on-strings|§1.3]], [[1-models-of-computation/01-strings#more-recursive-functions|more recursive functions]] · concepts: [[concepts/induction-on-strings]], [[concepts/strings]]*
@@ -132,4 +132,4 @@ Look at how the two tools split the work. The induction hypothesis is applied on
 > Midterm-1-style exams devote a whole problem to a newly defined string function like $\textsf{sort}$. A proof is graded with the induction rubric, out of 10: **1** for starting from an arbitrary string; **2** for an explicitly stated strong hypothesis (weak induction is discouraged); **2** for cases that cover every string — three here, mirroring the definition; **1** for the base case; **2** for applying the hypothesis correctly — to $x$, never to $\textsf{sort}(x)\bullet\mathtt{1}$; **2** for the remaining details, with every line justified by a definition, a lemma or the hypothesis. A lemma you need is part of your proof and is graded with it; results from lecture, the course notes, labs or homework solutions (Lemmas 1.1–1.3, for instance) may be cited without proof. "Clearly" draws scrutiny. See [[0-toolkit/06-how-exams-are-graded|how exams are graded]].
 
 ### Sources for this page
-An original problem in the style of the Midterm 1 induction problem; the function $\textsf{sort}$, both proofs, the lemma and the traps are ours (the course's practice exams use other functions). The proof template and Lemma 1.2 are from Erickson, *Models of Computation*, §1.3. Checked by `tools/checks/problems_1.py`: the examples and the unfolding, part (a), the lemma, part (b) and the closed form on every binary string of length at most 14, the length of $\textsf{sort}(x)\bullet\mathtt{1}$, and the counterexamples in the traps.
+An original problem in the style of the Midterm 1 induction problem; the function $\textsf{sort}$, both proofs, the lemma and the traps are ours (the course's practice exams use other functions). The proof template and Lemma 1.2 are from Erickson, *Models of Computation*, §1.3. Checked by a script: the examples and the unfolding, part (a), the lemma, part (b) and the closed form on every binary string of length at most 14, the length of $\textsf{sort}(x)\bullet\mathtt{1}$, and the counterexamples in the traps.

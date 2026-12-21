@@ -1,7 +1,7 @@
 ---
 title: "Language transformations"
 description: "How to prove that a transformed language is regular whenever L is: start from an arbitrary DFA for L and build an NFA — simulation for {w : f(w) ∈ L}, guessing for {f(w) : w ∈ L} — with the exam template, the rubric and the classic slips."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["regular language transformation", "language transformation"]
 ---
 

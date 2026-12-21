@@ -1,7 +1,7 @@
 ---
 title: "Recursion"
 description: "Reduce a problem to strictly smaller instances of itself plus directly solved base cases; the Recursion Fairy is the induction hypothesis. How to specify, prove and analyze a recursive algorithm, and the classic mistakes."
-tags: [concept, algorithms, recursion, midterm-2]
+tags: [concept, algorithms, recursion]
 aliases: ["recursive algorithm", "Recursion Fairy", "simplify and delegate", "base case"]
 ---
 

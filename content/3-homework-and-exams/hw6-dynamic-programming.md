@@ -1,7 +1,7 @@
 ---
 title: "HW6 — dynamic programming, worked through"
 description: "Homework 6 (CS/ECE 374 A, Fall 2026) explained for someone who has only skimmed the dynamic programming notes: the method and the grading rubric in one page, then days off with a sliding-window rule, maximum flatness of a subsequence, and the two palindrome practice problems — each built up from the question 'what do I need to remember?' to a recurrence, an evaluation order and a running time."
-tags: [homework, algorithms, dynamic-programming, midterm-2]
+tags: [homework, algorithms, dynamic-programming]
 ---
 
 *Homework 6 · CS/ECE 374 A, Fall 2026 · dynamic programming · the method: [[2-algorithms/03-dynamic-programming|Chapter 3]], [[concepts/dynamic-programming|dynamic programming]] · the rubric: [[0-toolkit/06-how-exams-are-graded#12-dynamic-programming|how exams are graded §12]] · the write-up template: [[0-toolkit/02-proof-templates#20-writing-up-a-dynamic-program|proof templates §20]]*

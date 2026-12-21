@@ -1,7 +1,7 @@
 ---
 title: "Lab 7a — Backtracking for longest subsequences"
 description: "Recursive backtracking for five subsequence problems: longest decreasing, alternating and convex subsequences (scan the array and remember the last one or two elements chosen) and longest palindrome subsequence and shortest palindrome supersequence (recurse on intervals, from both ends inward)."
-tags: [lab, algorithms, backtracking, midterm-2]
+tags: [lab, algorithms, backtracking]
 ---
 
 *Lab 7a · October 7 · CS/ECE 374 A, Fall 2026 · [[concepts/backtracking|backtracking]] · uses [[2-algorithms/02-backtracking#26-longest-increasing-subsequence|§2.6]], [[2-algorithms/02-backtracking#27-longest-increasing-subsequence-take-2|§2.7]] · rubric: [[0-toolkit/06-how-exams-are-graded#11-recursive-algorithms|how exams are graded §11]] · as dynamic programs: [[3-homework-and-exams/lab-07b|Lab 7b]] · solutions: explained from the official solutions*
@@ -210,4 +210,4 @@ $$
 
 ### Sources for this page
 
-Lab 7a handout (CS/ECE 374 A, Fall 2026, October 7) and its official solutions, explained in our own words; the function names ($\textsf{LDSsmaller}$, $\textsf{LASabove}$, $\textsf{LXS}$, …) follow the site's LIS pages rather than the solutions. Two corrections: the official convex recurrence needs base value 2 (it returns 5 instead of 6 on the example), and the handout's palindrome example has answer 9, not 7. Every recurrence on this page is implemented as plain recursion and compared with brute force over all subsequences (for supersequences, over all palindromes of each length) on all arrays of length at most 7 over $\{1, 2, 3, 4\}$, all permutations of length at most 7 and random arrays of length up to 12; the handout's examples (also by exhaustive search), every witness subsequence, the two corrections, the shortcut lemmas, the identity $\textsf{SPS} = 2m - \textsf{LPS}$ and the call counts behind the running times are checked by `tools/checks/labs_07.py`.
+Lab 7a handout (CS/ECE 374 A, Fall 2026, October 7) and its official solutions, explained in our own words; the function names ($\textsf{LDSsmaller}$, $\textsf{LASabove}$, $\textsf{LXS}$, …) follow the site's LIS pages rather than the solutions. Two corrections: the official convex recurrence needs base value 2 (it returns 5 instead of 6 on the example), and the handout's palindrome example has answer 9, not 7. Every recurrence on this page is implemented as plain recursion and compared with brute force over all subsequences (for supersequences, over all palindromes of each length) on all arrays of length at most 7 over $\{1, 2, 3, 4\}$, all permutations of length at most 7 and random arrays of length up to 12; the handout's examples (also by exhaustive search), every witness subsequence, the two corrections, the shortcut lemmas, the identity $\textsf{SPS} = 2m - \textsf{LPS}$ and the call counts behind the running times are checked by a script.

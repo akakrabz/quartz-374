@@ -1,7 +1,7 @@
 ---
 title: "Dynamic programming on trees"
 description: "When the input is a tree: subproblems are subtrees, the memoization structure is the tree itself, the evaluation order is post-order, and the time is O(n) — maximum independent set and minimum vertex cover as examples."
-tags: [concept, algorithms, dynamic-programming, midterm-2]
+tags: [concept, algorithms, dynamic-programming]
 aliases: ["tree DP", "DP on trees", "maximum independent set in a tree", "post-order dynamic programming"]
 ---
 

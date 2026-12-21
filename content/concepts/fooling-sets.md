@@ -1,7 +1,7 @@
 ---
 title: "Fooling sets"
 description: "Strings that must all reach different states of any DFA for L: a finite fooling set is a lower bound on the number of states, an infinite one proves L is not regular. The exam proof template, how to choose the set, and how the proof is graded."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["fooling set", "distinguishing suffix", "non-regularity proof"]
 ---
 

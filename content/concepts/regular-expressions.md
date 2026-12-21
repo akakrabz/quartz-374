@@ -1,7 +1,7 @@
 ---
 title: "Regular expressions"
 description: "The notation for regular languages — ∅, strings, + (union), concatenation and * — with precedence, equivalence, a design recipe, expression trees, and the five-case structural induction."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["regular expression", "regex", "expression tree", "regular expression tree"]
 ---
 

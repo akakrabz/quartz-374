@@ -1,7 +1,7 @@
 ---
 title: "Breadth-first search"
 description: "Whatever-first search with a FIFO queue: in an unweighted graph it finds the fewest-edge distance from the source to every vertex, and a tree of shortest paths, in O(V + E) time, processing the vertices layer by layer."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["BFS", "breadth-first search", "BFSWithToken", "breadth-first spanning tree"]
 ---
 

@@ -1,15 +1,15 @@
 ---
 title: "Final exam practice test 2 — solutions"
 description: "Seven problems in the final's format, solved: a fooling set for 'the first run is as long as the number of runs', and a language of runs that turns out to be 'even length'; two tokens moving in lockstep (reachability in a graph of pairs); mostly independent sets (from independent set, with a clique of fillers) or two disjoint independent sets (from independent set, by a join); longest palindromic and double-palindromic subsequences; the largest complete subtree of a binary tree; and twenty true/false items on recurrences, dags, depth-first search, an evaluation order, a correct undecidability reduction, Kleene star and reductions."
-tags: [exam, final, algorithms, np-hardness, undecidability, regular]
+tags: [exam, algorithms, np-hardness, undecidability, regular]
 ---
 
-*Final exam practice test 2 · CS/ECE 374 A, Fall 2026 · seven problems in 180 minutes · the other tests: [[3-homework-and-exams/final-practice-1|test 1]], [[3-homework-and-exams/final-practice-3|test 3]] · the plan and the problem types: [[0-toolkit/10-final-review|final exam review]] · how it is graded: [[0-toolkit/06-how-exams-are-graded|rubrics]]*
+*Final exam practice test 2 · CS/ECE 374 A, Fall 2026 · seven problems in 180 minutes · the other tests: [[3-homework-and-exams/final-practice-1|test 1]], [[3-homework-and-exams/final-practice-3|test 3]] · the problem types: [[0-toolkit/10-course-review|whole-course review]] · how it is graded: [[0-toolkit/06-how-exams-are-graded|rubrics]]*
 
 > [!note] Where these solutions come from
-> No official solutions had been posted when this page was written (Dec 5). The course goes over this test in the last lecture, Tue Dec 8, and posts handwritten solutions late that evening; compare with them then. Every algorithm, reduction, automaton and fooling set here is checked against brute force by `tools/checks/exams_final.py`. Each answer is folded: work the problem first.
+> No official solutions had been posted when this page was written, so the solutions are ours. Every algorithm, reduction, automaton and fooling set here is checked against brute force by a script. Each answer is folded: work the problem first.
 >
-> **Checked against Fall 2025 (Dec 6).** The Fall 2025 course used this same test, and its instructor worked all of it in her last lecture and a follow-up video ([[5-lecture-log/fa25/2025-12-09|Fall 2025 review day]], spoilers). Every answer here agrees with hers except 6(a)2, which now follows her answer; see [[#checked-against-the-fall-2025-walkthrough|the comparison at the end]].
+> **Checked against Fall 2025.** The Fall 2025 course used this same test, and its instructor worked all of it in her last lecture and a follow-up video ([[5-lecture-log/fa25/2025-12-09|Fall 2025 review day]]). Every answer here agrees with hers except 6(a)2, which now follows her answer; see [[#checked-against-the-fall-2025-walkthrough|the comparison at the end]].
 
 > [!abstract] In one breath
 > **Problem 1**: $\mathtt{0}^+$ fools "first run = number of runs" with a suffix of $i-1$ one-symbol runs; and "an even number of odd-length runs" is just **even length**, since the number of odd runs has the parity of the total length. **Problem 2** is reachability from $(1, 1)$ to $(n, n)$ in a graph whose vertices are pairs of token positions, $O(n^2)$. **Problem 3**: add a clique of $k-1$ fillers and ask for a mostly independent set of size $2k-1$; or join $G$ to $k$ new independent vertices. **Problem 4** is the interval DP for the longest palindromic subsequence, then the best split point for two palindromes. **Problem 5**: the largest complete subtree rooted at $v$ has depth $1 + \min$ of its children's. **Problems 6–7** are true/false: one subtle $O(\cdot)$, an evaluation order that runs the wrong way, a reduction that is *correct* this time, closure of decidable languages under star, and what a reduction does and does not transfer.
@@ -249,7 +249,7 @@ tags: [exam, final, algorithms, np-hardness, undecidability, regular]
 
 ## Checked against the Fall 2025 walkthrough
 
-> [!success]- The Fall 2025 instructor's answers, problem by problem (spoilers)
+> [!success]- The Fall 2025 instructor's answers, problem by problem
 > | problem | Fall 2025 instructor ([[5-lecture-log/fa25/2025-12-09\|Dec 9, 2025]]) | this page |
 > |---|---|---|
 > | 1(a) | fooling set $\{\mathtt0^{2i+1}\}$, suffix $(\mathtt{10})^j$ | $\mathtt0^+$ with an alternating suffix; both correct |
@@ -259,7 +259,7 @@ tags: [exam, final, algorithms, np-hardness, undecidability, regular]
 > | 3(b) | two copies of $G$ joined completely; proved for the optimization problem | $G$ joined to $k$ new independent vertices; decision version |
 > | 4 | interval dynamic program $\textsf{LPS}(i,j)$, $O(n^2)$; for (b), the best split read from the same table | the same |
 > | 5 | depth of the largest complete subtree rooted at each node, in postorder | the same |
-> | 6(a) | yes, **no**, no, no, no | the same since Dec 6 (item 2 was yes) |
+> | 6(a) | yes, **no**, no, no, no | the same (item 2 was first answered yes) |
 > | 6(b) | yes, no, yes, yes, yes | the same |
 > | 7(a) | yes, yes, no, yes, no | the same |
 > | 7(b) | no, yes, no, yes, no | the same |
@@ -267,4 +267,4 @@ tags: [exam, final, algorithms, np-hardness, undecidability, regular]
 > On 3(b) she reduced to the problem as asked, which is the largest $k$: call the black box on the new graph and return its $k$. She noted that a reduction to the decision version would also be accepted. Writing the answer as asked is the safe choice.
 
 ### Sources for this page
-Problems from the CS/ECE 374 A (Fall 2026) "Practice Final Exam 2" handout, paraphrased; no official solutions had been posted on Dec 5, so the solutions are ours. Checked by `tools/checks/exams_final.py` (practice final 2 section): the fooling-set suffix of 1(a) for all $i\ne j\le 13$; "even number of odd runs ⟺ even length" on all strings up to length 14, and the DFA and regular expression by exact equivalence; Problem 2's two examples (the winning sequence, and the forced loss) and the search against all move sequences on 250 random puzzles; both NP-hardness reductions against brute force for both problems on every graph with at most 4 vertices and over a hundred random graphs with 5 or 6; both palindrome dynamic programs against all subsequences of 400 random strings, and the handout's 7 and 12 with its example subsequences; the complete-subtree recursion against all connected subgraphs of 200 random trees; the recurrences numerically; both evaluation orders of $\textsf{Huh}$ with a read-before-write guard; Professor Canard's reduction on a model of $M$'s three behaviors; the star decider against all splittings; the reduction from $\{\mathtt{0}\}$ to $\{\mathtt{1}\}$. Compared on Dec 6 with the Fall 2025 instructor's walkthrough of the same test ([[5-lecture-log/fa25/2025-12-09|the review day's two recordings]]); one answer, 6(a)2, changed.
+Problems from the CS/ECE 374 A (Fall 2026) "Practice Final Exam 2" handout, paraphrased; no official solutions had been posted when it was written, so the solutions are ours. Checked by a script (practice final 2 section): the fooling-set suffix of 1(a) for all $i\ne j\le 13$; "even number of odd runs ⟺ even length" on all strings up to length 14, and the DFA and regular expression by exact equivalence; Problem 2's two examples (the winning sequence, and the forced loss) and the search against all move sequences on 250 random puzzles; both NP-hardness reductions against brute force for both problems on every graph with at most 4 vertices and over a hundred random graphs with 5 or 6; both palindrome dynamic programs against all subsequences of 400 random strings, and the handout's 7 and 12 with its example subsequences; the complete-subtree recursion against all connected subgraphs of 200 random trees; the recurrences numerically; both evaluation orders of $\textsf{Huh}$ with a read-before-write guard; Professor Canard's reduction on a model of $M$'s three behaviors; the star decider against all splittings; the reduction from $\{\mathtt{0}\}$ to $\{\mathtt{1}\}$. Compared on Dec 6 with the Fall 2025 instructor's walkthrough of the same test ([[5-lecture-log/fa25/2025-12-09|the review day's two recordings]]); one answer, 6(a)2, changed.

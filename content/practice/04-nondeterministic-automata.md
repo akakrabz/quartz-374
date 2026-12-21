@@ -1,7 +1,7 @@
 ---
 title: "Practice — Chapter 4: Nondeterministic automata"
 description: "10 practice problems (4 easy, 3 medium, 3 hard) on NFA design by guessing, running NFAs with ε-transitions, the subset construction, Thompson's algorithm, state elimination and two-part regular language transformations, each with a folded hint and a worked solution."
-tags: [practice, regular, midterm-1]
+tags: [practice, regular]
 chapter: 4
 ---
 
@@ -488,6 +488,6 @@ Work each problem on paper first. Open the **hint** only when stuck, and the **s
 > **Answer.** (a) DFA on $Q^Q\cup(Q^Q\times Q)$: while reading the leading 0s keep $\tau = \delta^*(\cdot,\mathtt{0}^k)$; from the first $\mathtt{1}$ on keep $\tau$ and run $M$ from $s$ on $x$; accept $\tau$ iff $\tau(s)\in A$ and $(\tau,q)$ iff $\tau(q)\in A$. (b) NFA that either runs $M$ on an all-0 input (the $\textsf{zeros}$ branch), or guesses $p = \delta^*(s,\mathtt{0}^k)$, runs $M$ from $p$ on $x$, jumps by $\varepsilon$ to the tail when $M$ accepts, and accepts iff $M$ from $s$ on the remaining 0s ends exactly at $p$.
 
 ### Sources for this page
-Problems 4.1, 4.2, 4.5, 4.6 and 4.8–4.10 are original; the transformations $\textsf{rot}$, $\textsf{off}$ and $\textsf{back}$ were made up for this page in the format of the exams' two-part transformation problem ([[1-models-of-computation/04-nondeterministic-automata#49-regular-language-transformations|§4.9]]). Classic textbook-style exercises, in our own words: the NFA for "the last symbol appeared earlier" (4.3), the third-symbol-from-the-end blow-up in 4.1(e), the Kleene-star slip of 4.4, and eliminating the two-parity DFA (4.7). None is taken from a course exam or homework. Every NFA, DFA, run, subset-construction table, Thompson count and regular expression, and every transformation (implemented for an arbitrary DFA and tested on 300 random DFAs with 2–4 states plus the edge cases $\varnothing$, $\{\varepsilon\}$, $\mathtt{1}^*$ and $\Sigma^*$), is checked by `tools/practice/checks/ch04.py`.
+Problems 4.1, 4.2, 4.5, 4.6 and 4.8–4.10 are original; the transformations $\textsf{rot}$, $\textsf{off}$ and $\textsf{back}$ were made up for this page in the format of the exams' two-part transformation problem ([[1-models-of-computation/04-nondeterministic-automata#49-regular-language-transformations|§4.9]]). Classic textbook-style exercises, in our own words: the NFA for "the last symbol appeared earlier" (4.3), the third-symbol-from-the-end blow-up in 4.1(e), the Kleene-star slip of 4.4, and eliminating the two-parity DFA (4.7). None is taken from a course exam or homework. Every NFA, DFA, run, subset-construction table, Thompson count and regular expression, and every transformation (implemented for an arbitrary DFA and tested on 300 random DFAs with 2–4 states plus the edge cases $\varnothing$, $\{\varepsilon\}$, $\mathtt{1}^*$ and $\Sigma^*$), is checked by a script.
 
 *Previous: [[practice/03-finite-state-machines|Chapter 3 practice]] · next: [[practice/05-context-free-languages|Chapter 5 practice]] · [[practice/index|all practice]]*

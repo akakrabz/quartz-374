@@ -1,7 +1,7 @@
 ---
 title: "Counting arguments"
 description: "There are only countably many regular expressions, grammars and Turing machines but uncountably many languages, so almost every language is not regular, not context-free and not even acceptable — and what this argument can and cannot prove."
-tags: [concept, regular, context-free, undecidability, midterm-1]
+tags: [concept, regular, context-free, undecidability]
 aliases: ["counting argument", "countability argument", "uncountably many languages"]
 ---
 

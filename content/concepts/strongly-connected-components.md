@@ -1,7 +1,7 @@
 ---
 title: "Strongly connected components"
 description: "The classes of mutual reachability in a directed graph; contracting them gives the strong component graph scc(G), which is always a dag; all of them in O(V + E) time by the Kosaraju–Sharir algorithm (or Tarjan's)."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["strong components", "SCC", "strong component graph", "condensation", "Kosaraju-Sharir algorithm", "Tarjan's algorithm"]
 ---
 

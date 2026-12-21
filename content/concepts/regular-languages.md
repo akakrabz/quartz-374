@@ -1,7 +1,7 @@
 ---
 title: "Regular languages"
 description: "The languages built from ∅ and single strings by finitely many unions, concatenations and stars — exactly the languages of DFAs and NFAs. The recursive definition, three ways to prove a language regular, and the operations that preserve regularity."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["regular language", "automatic language"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Kleene's theorem"
 description: "Regular expressions, DFAs and NFAs (with or without ε-transitions) describe exactly the same languages, the regular languages. The cycle of conversions, the construction behind each arrow, and how big each one gets."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["Kleene theorem", "equivalence of regular expressions and automata"]
 ---
 

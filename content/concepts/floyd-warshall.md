@@ -1,7 +1,7 @@
 ---
 title: "Floyd–Warshall"
 description: "The O(V³)-time, O(V²)-space dynamic program for all-pairs shortest paths that restricts the intermediate vertices of a path to 1, …, r; its recurrence in the rubric's format, why updating in place is safe, negative-cycle detection, and Warshall's transitive closure."
-tags: [concept, algorithms, graphs, dynamic-programming, midterm-2]
+tags: [concept, algorithms, graphs, dynamic-programming]
 aliases: ["Floyd-Warshall", "Floyd–Warshall algorithm", "FloydWarshall", "Kleene–Roy–Floyd–Warshall", "Warshall's algorithm", "transitive closure"]
 ---
 

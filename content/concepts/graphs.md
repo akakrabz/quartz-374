@@ -1,7 +1,7 @@
 ---
 title: "Graphs"
 description: "A graph is a set of pairs of things: directed and undirected graphs, the V/E conventions, degrees, walks, paths, cycles, reachability, components, trees, forests and dags, and the two standard data structures — adjacency lists and adjacency matrices — with what each operation costs."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["graph", "undirected graph", "directed graph", "adjacency list", "adjacency matrix", "graph terminology"]
 ---
 

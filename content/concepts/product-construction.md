@@ -1,7 +1,7 @@
 ---
 title: "Product construction"
 description: "Run two DFAs in parallel on pairs of states; the choice of accepting pairs gives intersection, union, difference or symmetric difference — the proof that regular languages are closed under every boolean operation."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["product automaton", "product DFA", "cross-product construction"]
 ---
 

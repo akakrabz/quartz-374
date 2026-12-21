@@ -1,7 +1,7 @@
 ---
 title: "Worked problem — CNF conversion, step by step"
 description: "A grammar for balanced strings with an ε-rule, a unit rule and a long rule, converted to Chomsky normal form with steps 0–6 of the textbook algorithm: every intermediate grammar, the step that creates a new unit rule, the right order for removing unit rules, and a check of the result."
-tags: [problem, context-free, midterm-1]
+tags: [problem, context-free]
 ---
 
 *Problem · a conversion exercise on Chomsky normal form · uses [[1-models-of-computation/05-context-free-languages#58-chomsky-normal-form|§5.8]], [[1-models-of-computation/05-context-free-languages#59-the-cnf-conversion-algorithm|§5.9]] · concepts: [[concepts/chomsky-normal-form]], [[concepts/context-free-grammars]]*
@@ -101,4 +101,4 @@ seven steps, $2\cdot4-1$. ✓
 > No standard rubric targets CNF conversions. A conversion goes wrong in one of two visible ways: the result is **not in CNF** (a leftover unit rule, an $\varepsilon$-rule for a nonterminal other than the start symbol, a terminal in a rule of length 2), or it generates a **different language** — and a forgotten variant in step 3 usually changes infinitely many strings, as $B\to\mathtt{1}$ does here. On the grammar rubric's scale (2 for syntax, 8 for correctness), infinitely many wrong strings cost all the correctness points. Writing down every intermediate grammar is what lets you test each step on short strings.
 
 ### Sources for this page
-The grammar is a variant, with an explicit unit rule, of the balanced-parentheses grammar of Erickson, *Models of Computation*, §5.4, and the algorithm is the book's §5.9, in our own words; the problem, the intermediate grammars, the traps and their consequences are ours. Checked by `tools/checks/problems_2.py`: every intermediate grammar generates exactly the balanced strings of length at most 12, the nullable set, the CNF test for the final grammar, the languages of $S$ and $B$, the decomposition of balanced strings, the derivation of `0011`, and both trap scenarios (no $B\to\mathtt{1}$; the wrong order in step 5).
+The grammar is a variant, with an explicit unit rule, of the balanced-parentheses grammar of Erickson, *Models of Computation*, §5.4, and the algorithm is the book's §5.9, in our own words; the problem, the intermediate grammars, the traps and their consequences are ours. Checked by a script: every intermediate grammar generates exactly the balanced strings of length at most 12, the nullable set, the CNF test for the final grammar, the languages of $S$ and $B$, the decomposition of balanced strings, the derivation of `0011`, and both trap scenarios (no $B\to\mathtt{1}$; the wrong order in step 5).

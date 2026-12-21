@@ -1,7 +1,7 @@
 ---
 title: "Practice — Chapter 3: Finite-state machines"
 description: "10 practice problems (4 easy, 3 medium, 3 hard) on DFA design and correctness, the product construction, fooling sets and minimization, each with a folded hint and a worked solution."
-tags: [practice, regular, midterm-1]
+tags: [practice, regular]
 chapter: 3
 ---
 
@@ -474,6 +474,6 @@ Work each problem on paper first. Open the **hint** only when stuck, and the **s
 > **Answer.** (a) $H$. (b) Initially the 8 pairs between $\{A,B,C,D\}$ and $\{E,G\}$; pass 1: $\{A,C\},\{B,C\},\{C,D\}$; pass 2: $\{A,B\},\{B,D\}$; pass 3: nothing. (c) Four states $AD$, $B$, $C$, $EG$; $L(M)$ is the set of strings containing `101`. (d) $S = \{\varepsilon,\mathtt{1},\mathtt{10},\mathtt{101}\}$ is a fooling set of size 4.
 
 ### Sources for this page
-All ten problems were written for this page in the style of the course's exams; none is taken from a course exam or homework. Problem 3.7 (the squares $\{ww\}$ are not regular) and part (b) of 3.9 (equally many `01`s and `10`s is a regular condition) are classic textbook exercises, and 3.2 is a standard bounded-counter design, all in our own words; the rest are original. The methods are those of the book's Chapter 3: the correctness template (§3.3), DFAs as algorithms (§3.5), the product construction and closure properties (§§3.6–3.7), fooling sets and the closure trick (§3.8), the Myhill–Nerode theorem (§3.9) and Moore's algorithm (§3.10). Every DFA, regular expression, fooling-set suffix and Moore pass on this page is checked by `tools/practice/checks/ch03.py`.
+All ten problems were written for this page in the style of the course's exams; none is taken from a course exam or homework. Problem 3.7 (the squares $\{ww\}$ are not regular) and part (b) of 3.9 (equally many `01`s and `10`s is a regular condition) are classic textbook exercises, and 3.2 is a standard bounded-counter design, all in our own words; the rest are original. The methods are those of the book's Chapter 3: the correctness template (§3.3), DFAs as algorithms (§3.5), the product construction and closure properties (§§3.6–3.7), fooling sets and the closure trick (§3.8), the Myhill–Nerode theorem (§3.9) and Moore's algorithm (§3.10). Every DFA, regular expression, fooling-set suffix and Moore pass on this page is checked by a script.
 
 *Previous: [[practice/02-regular-languages|Chapter 2 practice]] · next: [[practice/04-nondeterministic-automata|Chapter 4 practice]] · [[practice/index|all practice]]*

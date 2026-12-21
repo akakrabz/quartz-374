@@ -1,7 +1,7 @@
 ---
 title: "Practice — Chapter 5: Context-free languages"
 description: "10 practice problems (4 easy, 3 medium, 3 hard) on context-free grammars: designing them with a description of every nonterminal, closure properties, grammars from DFAs and recursive automata, ambiguity, Chomsky normal form, non-regularity plus a grammar in the exam format, and a full L(G) = L proof, each with a folded hint and a worked solution."
-tags: [practice, context-free, midterm-1]
+tags: [practice, context-free]
 chapter: 5
 ---
 
@@ -458,6 +458,6 @@ Work each problem on paper first. Open the **hint** only when stuck, and the **s
 > **Answer.** Strong induction on $\lvert w\rvert$ in both directions. $L(S)\subseteq P$: one case per rule, checking every prefix. $P\subseteq L(S)$: cut a non-empty $w\in P$ after its shortest non-empty balanced prefix $\mathtt{0}x\mathtt{1}$, giving $w = \mathtt{0}x\mathtt{1}y$ with $x, y\in P$; if there is none, $w = \mathtt{0}x$ with $x\in P$.
 
 ### Sources for this page
-All ten problems were written for this page in the style of the course's exams; none is taken from a course exam or homework. The dangling-else ambiguity (5.6), the grammar for prefixes of balanced strings (5.6, 5.10) and the grammar of a DFA (5.2) are classic textbook material, and the intersection of a grammar with a DFA in 5.1(b) is the standard construction (not in the book's chapter); all are in our own words. The methods are those of the book's Chapter 5: parse trees and ambiguity (§5.2), proving $L(G) = L$ by induction (§5.3), designing grammars (§5.4), regular languages are context-free (§5.5), closure properties and the non-context-free language $\{\mathtt{0}^n\mathtt{1}^n\mathtt{0}^n\}$ (§5.6), recursive automata and Lemma 5.6 (§5.7), and Chomsky normal form (§§5.8–5.9); the fooling sets are those of Chapter 3. Every grammar, derivation, parse-tree count, conversion step and fooling-set suffix on this page is checked by `tools/practice/checks/ch05.py`.
+All ten problems were written for this page in the style of the course's exams; none is taken from a course exam or homework. The dangling-else ambiguity (5.6), the grammar for prefixes of balanced strings (5.6, 5.10) and the grammar of a DFA (5.2) are classic textbook material, and the intersection of a grammar with a DFA in 5.1(b) is the standard construction (not in the book's chapter); all are in our own words. The methods are those of the book's Chapter 5: parse trees and ambiguity (§5.2), proving $L(G) = L$ by induction (§5.3), designing grammars (§5.4), regular languages are context-free (§5.5), closure properties and the non-context-free language $\{\mathtt{0}^n\mathtt{1}^n\mathtt{0}^n\}$ (§5.6), recursive automata and Lemma 5.6 (§5.7), and Chomsky normal form (§§5.8–5.9); the fooling sets are those of Chapter 3. Every grammar, derivation, parse-tree count, conversion step and fooling-set suffix on this page is checked by a script.
 
 *Previous: [[practice/04-nondeterministic-automata|Chapter 4 practice]] · next: [[practice/06-turing-machines|Chapter 6 practice]] · [[practice/index|all practice]]*

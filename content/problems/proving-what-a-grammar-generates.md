@@ -1,7 +1,7 @@
 ---
 title: "Worked problem — Proving what a grammar generates"
 description: "The grammar S → 0S11 | 0S | ε generates exactly the strings 0^m 1^(2n) with m ≥ n ≥ 0: both inclusions proved in full as a model answer, with the base cases, the role of the ε-rule, why the induction hypothesis applies, and a note on ambiguity."
-tags: [problem, context-free, midterm-1]
+tags: [problem, context-free]
 ---
 
 *Problem · a grammar-correctness proof: two inductions, graded with the induction rubric · uses [[1-models-of-computation/05-context-free-languages#53-from-grammar-to-language|§5.3]] · concepts: [[concepts/context-free-grammars]], [[concepts/induction-on-strings]], [[concepts/parse-trees-and-ambiguity]]*
@@ -95,4 +95,4 @@ Here $T$ generates $\{\mathtt{0}^n\mathtt{1}^{2n}\mid n\ge0\}$ and $S$ puts the 
 > Midterm-1-style exams ask for a grammar without a proof (homework also asks for a description of each nonterminal). A correctness proof like this one consists of two inductions, each graded with the standard induction rubric, out of 10: **1** for starting from an arbitrary object (an arbitrary pair $m\ge n\ge0$; an arbitrary string with a fixed derivation), **2** for an explicitly stated strong induction hypothesis, **2** for cases that cover everything (three in each direction here), **1** for the base case, **2** for using the hypothesis correctly — only on legal, smaller objects, which is what the checks $m-1\ge n-1$ and $\lvert x\rvert<\lvert w\rvert$ are for — and **2** for the remaining details. "Clearly" draws scrutiny. See [[0-toolkit/06-how-exams-are-graded|how exams are graded]].
 
 ### Sources for this page
-A classic textbook-style exercise, written in our own words; the problem statement, both proofs, the traps, the parse-tree count and the unambiguous grammar are ours, and the proof pattern follows Lemmas 5.1–5.3 of Erickson, *Models of Computation*, §5.3. Checked by `tools/checks/problems_2.py`: $L(G) = L$ on all strings of length at most 14, the derivation built in (a) for every $m\ge n$ with $m+2n\le16$, the facts used in each case of (b), the alternative derivation of `0011`, the $S\to SS$ counterexample, the count $\binom{m}{n}$ of parse trees, and the language and unambiguity of the second grammar.
+A classic textbook-style exercise, written in our own words; the problem statement, both proofs, the traps, the parse-tree count and the unambiguous grammar are ours, and the proof pattern follows Lemmas 5.1–5.3 of Erickson, *Models of Computation*, §5.3. Checked by a script: $L(G) = L$ on all strings of length at most 14, the derivation built in (a) for every $m\ge n$ with $m+2n\le16$, the facts used in each case of (b), the alternative derivation of `0011`, the $S\to SS$ counterexample, the count $\binom{m}{n}$ of parse trees, and the language and unambiguity of the second grammar.

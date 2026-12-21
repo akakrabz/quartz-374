@@ -1,7 +1,7 @@
 ---
 title: "Depth-first search"
 description: "Recursive depth-first search and the DFSAll wrapper; starting and finishing times, the nesting of active intervals, and the classification of edges as tree, forward, back or cross — the facts that cycle detection, topological sort and strong components rest on."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["DFS", "DFSAll", "preorder and postorder", "edge classification", "back edge", "depth-first forest"]
 ---
 

@@ -1,22 +1,20 @@
 ---
-title: "Fall 2025 lectures (previous semester): NP-hardness, undecidability, the review day"
-description: "Six days of Fall 2025 CS/ECE 374 A lectures, from the recordings' transcripts: the end of NP-hardness (CircuitSat, 3SAT, independent set, Hamiltonian cycle, subset sum, choosing a problem to reduce from), both undecidability lectures (diagonalization, the halting problem, reductions, Rice's theorem), and the review day on which the instructor worked the practice final that is this semester's Practice Final 2."
+title: "Fall 2025 lectures: NP-hardness, undecidability, the review day"
+description: "Six days of Fall 2025 CS/ECE 374 A lectures, from the recordings' transcripts: the end of NP-hardness (CircuitSat, 3SAT, independent set, Hamiltonian cycle, subset sum, choosing a problem to reduce from), both undecidability lectures (diagonalization, the halting problem, reductions, Rice's theorem), and the review day on which the instructor worked the practice final that is the Fall 2026 Practice Final 2."
 tags: [lecture, fall-2025]
 ---
 
-The lecture recordings of the last weeks of **Fall 2025**, one page per day, in the same format as [[5-lecture-log/index|this semester's lecture log]]: the date, the topics in order, the examples worked, what the instructor said, and links to where this site explains each topic.
+The lecture recordings of the last weeks of **Fall 2025**, one page per day, in the same format as [[5-lecture-log/index|the Fall 2026 lecture log]]: the date, the topics in order, the examples worked, what the instructor said, and links to where this site explains each topic.
 
-> [!warning] Why a previous semester is here
-> This semester's lecture log stops at November 12, 2026: there are no transcripts after that. These recordings cover the same material from the following week to the end of term: the rest of NP-hardness, both undecidability lectures, and a review day that works through the practice final this semester calls **Practice Final 2**. The topics line up with this semester's calendar almost lecture for lecture:
-> - Fall 2025's Nov 18 is this semester's Nov 17 (3SAT to independent set, vertex cover to Hamiltonian cycle).
+> [!note] Why Fall 2025 lectures are here
+> The Fall 2026 lecture recordings end at November 12, 2026. These Fall 2025 recordings cover the same material from the following week to the end of term: the rest of NP-hardness, both undecidability lectures, and a review day that works through the practice final in Fall 2026 calls **Practice Final 2**. The topics line up with the Fall 2026 calendar almost lecture for lecture:
+> - Fall 2025's Nov 18 is the Fall 2026 Nov 17 (3SAT to independent set, vertex cover to Hamiltonian cycle).
 > - Nov 20 is Nov 19 (subset sum, choosing a problem).
 > - Dec 2 is Dec 1 (SelfReject and Halt).
 > - Dec 4 is Dec 3 (reductions and Rice's theorem).
->
-> Their announcements, due dates and exam dates are Fall 2025's and do not apply now.
 
-> [!danger] Spoilers
-> [[5-lecture-log/fa25/2025-12-09|Tue Dec 9]] solves [[3-homework-and-exams/final-practice-2|Practice Final 2]] in full. Take that test first.
+> [!note] The review day
+> [[5-lecture-log/fa25/2025-12-09|Tue Dec 9]] solves [[3-homework-and-exams/final-practice-2|Practice Final 2]] in full; to practise, take that test before reading it.
 
 ## NP-hardness
 
@@ -37,7 +35,7 @@ The lecture recordings of the last weeks of **Fall 2025**, one page per day, in 
 
 | day | covered | worked | page |
 |---|---|---|---|
-| Tue Dec 9, 2025 | the final's format; read every problem first | all of the practice final = this semester's Practice Final 2 (in class and on video) | [[5-lecture-log/fa25/2025-12-09\|Dec 9]] |
+| Tue Dec 9, 2025 | the final's format; read every problem first | all of the practice final = the Fall 2026 Practice Final 2 (in class and on video) | [[5-lecture-log/fa25/2025-12-09\|Dec 9]] |
 
 ## What the instructor said that still applies
 
@@ -49,7 +47,7 @@ The lecture recordings of the last weeks of **Fall 2025**, one page per day, in 
 | [[5-lecture-log/fa25/2025-12-04\|Dec 4]] | undecidability | name every machine; undecidability reductions need not be polynomial; Rice's theorem is about the language accepted, not the machine's behaviour |
 | [[5-lecture-log/fa25/2025-12-09\|Dec 9]] | the exam | read all seven problems first; for "choose one", say which; define every dynamic-programming table entry in English; a recurrence with a dominating root is not $n^2\log n$ |
 
-Related: [[5-lecture-log/index|this semester's lecture log]] · [[0-toolkit/10-final-review|the final review]] · [[2-algorithms/12-np-hardness|Chapter 12]] · [[1-models-of-computation/07-undecidability|Chapter 7 (undecidability)]]
+Related: [[5-lecture-log/index|the Fall 2026 lecture log]] · [[0-toolkit/10-course-review|the whole-course review]] · [[2-algorithms/12-np-hardness|Chapter 12]] · [[1-models-of-computation/07-undecidability|Chapter 7 (undecidability)]]
 
 ### Sources for this page
 The seven Fall 2025 lecture-recording transcripts in `Transcripts/fa25` (automatic transcripts, named by recording number), one per page above; the review day has two, the lecture and the instructor's video of the same afternoon. The date of each is worked out on its page.

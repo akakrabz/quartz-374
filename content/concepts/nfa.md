@@ -1,7 +1,7 @@
 ---
 title: "NFA (nondeterministic finite automaton)"
 description: "A finite automaton that may have several transitions, none, or ε-transitions out of a state, and accepts if some sequence of choices ends in an accepting state: the definition with ε-reach, three intuitions, ε-removal, design tips and traps."
-tags: [concept, regular, midterm-1]
+tags: [concept, regular]
 aliases: ["NFA", "NFAs", "nondeterministic finite automaton", "nondeterministic finite-state automaton", "epsilon-transition", "epsilon-reach"]
 ---
 

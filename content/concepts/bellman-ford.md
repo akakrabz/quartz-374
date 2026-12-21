@@ -1,7 +1,7 @@
 ---
 title: "Bellman–Ford"
 description: "Shortest paths with arbitrary edge weights: relax every edge V − 1 times, then one more pass detects a negative cycle reachable from the source; O(VE) time. It is Bellman's dynamic program over the number of edges — DagSSSP in a layered dag — and Moore's queue version is its practical form."
-tags: [concept, algorithms, graphs, dynamic-programming, midterm-2]
+tags: [concept, algorithms, graphs, dynamic-programming]
 aliases: ["Bellman-Ford", "BellmanFord", "Bellman–Ford algorithm", "Bellman's equation", "Moore's improvement"]
 ---
 

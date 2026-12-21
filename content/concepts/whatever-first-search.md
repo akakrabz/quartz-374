@@ -1,7 +1,7 @@
 ---
 title: "Whatever-first search"
 description: "The generic graph traversal: keep candidate edges in a bag, mark each vertex the first time it comes out. It marks exactly the vertices reachable from the start in O(V + ET) time; a stack gives depth-first search, a queue breadth-first search, a priority queue best-first search."
-tags: [concept, algorithms, graphs, midterm-2]
+tags: [concept, algorithms, graphs]
 aliases: ["WhateverFirstSearch", "WFS", "best-first search", "graph traversal", "reachability"]
 ---
 
